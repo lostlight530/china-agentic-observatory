@@ -1,5 +1,8 @@
 # 2026-11 China Daily Index
 
+- [2026-11-29 C1–C8 Native / PARTIAL](2026-11-29.md)｜[pack](2026-11-29/)；2026-11-29T11:54:47+08:00｜11-28 #339 merged；W48 main 6/7, proposed 7/7; November OPEN. Day N proposal not merged.
+
+
 - [2026-11-28 C1–C8 Native / PARTIAL](2026-11-28.md)｜[pack](2026-11-28/)；main 27 original Native，proposed 28；W48 5/7 main、6/7 proposed；November OPEN；以下为历史截点
 
 ## 2026-11-27 forward reconciliation / current reading
