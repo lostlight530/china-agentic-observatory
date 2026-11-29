@@ -1,5 +1,9 @@
 # 2026 Monthly Canonical Index / 2026 月报规范索引
 
+## 2026-11-29｜Current coverage
+November OPEN; 28 original Native main, 29 proposed; Nov30 NOT_DUE. [November](2026-11.md).
+
+
 ## 2026-11-27 forward reconciliation / current reading
 
 2026-11-27 post-merge projection: Native [PR #335](https://github.com/lostlight530/china-agentic-observatory/pull/335) merged at `3cda9146493de249f71260106de46ffe9e63c5dd`; inspected main `d37c84f2ff49b4fd86f2f1811ed930963dd1a5bc`. W48 = 5/7 original Native, 28–29 NOT_DUE; November = 27/27 original Native, 28–30 NOT_DUE, OPEN. Earlier proposed/NOT_MERGED wording is historical.
