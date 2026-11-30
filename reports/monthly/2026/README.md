@@ -1,5 +1,8 @@
 # 2026 Monthly Canonical Index / 2026 月报规范索引
 
+## 2026-11-30｜当前覆盖
+October CLOSED_WITH_GAPS 30/31；November OPEN，29 original Native main，30 proposed；W48 FINAL 7/7，W49 OPEN；以下旧检查点为历史
+
 ## 2026-11-29｜Current coverage
 November OPEN; 28 original Native main, 29 proposed; Nov30 NOT_DUE. [November](2026-11.md).
 
@@ -18,7 +21,7 @@ September 29/30 Native, October 30/31 Native; both CLOSED_WITH_GAPS. Special pro
 | 2026-08 | CLOSED; correction appended 2026-09-01 | 7–31 Aug, 25 real days | First repository-native month. F.748.93 approval occurred 29 Aug but was discovered after closure; explicit correction preserves both dates. |
 | 2026-09 | CLOSED_WITH_GAPS | 29 retained same-day Dailies; explicit gap 2026-09-28 | Historical accounting closed after natural month end; producer-native `2026-09.md` remains frozen at its last OPEN cut per A2 close contract. W40 continues across the month boundary. |
 | 2026-10 | **CLOSED_WITH_GAPS** | 30 native C1–C8 dates: 1–11, 13–31 Oct; 12 Oct historical native gap | Natural month ended，W44 October intersection 6 dates，1 Nov Sunday settlement separate，closure accounted 2026-11-01 04:58:46 Asia/Shanghai |
-| 2026-11 | **OPEN** | 27 merged original Native through Nov27；Nov28 proposed → 28；Nov29–30 NOT_DUE | [November OPEN](./2026-11.md)｜W48 5/7 main，6/7 proposed；H1–H4 OPEN |
+| 2026-11 | **OPEN** | 29 original Native main；11-30 proposal → 30 | [November](2026-11.md)｜W48 FINAL 7/7，W49 OPEN；自然月未结束 |
 
 ```text
 closed month ≠ immutable error

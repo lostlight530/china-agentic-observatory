@@ -1,5 +1,9 @@
 # 2026-11 China Daily Index
 
+## 2026-11-30｜当前覆盖
+- [2026-11-30 C1–C8 Native / PARTIAL](2026-11-30.md)｜[pack](2026-11-30/)；main 29 original Native，proposal 30；W48 FINAL 7/7；W49 OPEN 0/7 main、1/7 proposed；November OPEN
+- 11-29 [#343](https://github.com/lostlight530/china-agentic-observatory/pull/343) 已合并；以下旧检查点保留其历史语义
+
 - [2026-11-29 C1–C8 Native / PARTIAL](2026-11-29.md)｜[pack](2026-11-29/)；2026-11-29T11:54:47+08:00｜11-28 #339 merged；W48 main 6/7, proposed 7/7; November OPEN. Day N proposal not merged.
 
 
