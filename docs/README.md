@@ -1,5 +1,13 @@
 # Presentation Layer / 展示层
 
+## Recorded-state parsing / 记录状态解析
+
+Daily discovery accepts canonical local dated Markdown links in both tables and bullet checkpoints; directory links, external URLs and prose dates do not count. Monthly checkpoint headings and both heading/bullet hypothesis formats are supported. Link presence is discovery evidence, not original Native execution credit.
+
+Weekly state is read from explicit recorded headings or state fields, including `Weekly FINAL` and `W48 FINAL`; the reader does not infer closure from today's date. The first explicit current state takes precedence over retained later-in-file historical checkpoints. An unrecognized hypothesis state is `UNVERIFIED`, never an invented `OPEN` state. Policy, standard and implementation states remain owned by their original sources, not this parser.
+
+页面只投影原文明确记录的状态，不因日期、页面读取成功或缺省标签推断政策实施或周报闭合
+
 本目录是 `china-agentic-observatory` 的**只读 Web 投影层**。
 
 它不创建第二套研究数据库，也不拥有 Daily、Weekly、Monthly、Source Registry、Watchlist、C1–C8、precise-object lifecycle、证据类别或 correction 状态。
