@@ -1,5 +1,11 @@
 # 2026-11 China Daily Index
 
+## 2026-12-01｜November main readback
+- Nov30 原生交付已合并，November 30/30 original Native
+- [Month settlement](../../../monthly/2026/2026-11.md) CLOSED for calendar/delivery only；[December index](../12/README.md)
+- 下方proposal与OPEN数字是各原作者截点，不再作为当前main状态
+
+
 ## 2026-11-30｜当前覆盖
 - [2026-11-30 C1–C8 Native / PARTIAL](2026-11-30.md)｜[pack](2026-11-30/)；main 29 original Native，proposal 30；W48 FINAL 7/7；W49 OPEN 0/7 main、1/7 proposed；November OPEN
 - 11-29 [#343](https://github.com/lostlight530/china-agentic-observatory/pull/343) 已合并；以下旧检查点保留其历史语义
