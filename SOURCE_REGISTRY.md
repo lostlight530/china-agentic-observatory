@@ -1,4 +1,10 @@
 > [!NOTE]
+
+## 2026-12-01｜Exact-object current status
+- Existing C-SAMR-GBT48073-2026｜publication 2026-08-28, effective 2026-12-01, current portal 现行｜https://std.samr.gov.cn/gb/search/gbDetailed?id=5A13050B025F303FE06397BE0A0ADA7D
+- This updates the current projection, preserves earlier 即将实施 observations, and does not establish portal-transition timestamp, product conformity, implementation coverage or equivalence with Agent protocols
+- International comparison route now uses IETF draft-ietf-agentproto-usecases-requirements-00, still a WG Internet-Draft; not domestic law or a formal crosswalk
+
 > **Current architecture interpretation — 2026-09-18**
 > - **Subject class:** `SOURCE REGISTRY`
 > - **Role:** Current admitted source-identity registry and bounded current-state notes for recurring China-observatory evidence surfaces
