@@ -156,3 +156,22 @@
 - Do not remove this pending state merely to present twenty green completions
 - No new source IDs, scientific conclusion promotion, formal data edits or research-system refactor
 - Rollback before acceptance: close the Draft; no production state has been changed by this document
+
+## Post-A1 cloud audit and dependency reconciliation — 2026-12-01
+
+- Reviewer: Cloud Audit / 云端审计 — ChatGPT (GPT-6.2 High, maintainer-designated configuration); separate AI reviewer, not human review.
+- Authorization: maintainer explicitly delegated this original PR's bounded review, supplementation and merge; original Codex author-time preview above remains immutable in meaning.
+- Original Independent A1: [#356](https://github.com/lostlight530/china-agentic-observatory/pull/356), merged with 536 original additions (NUMERIC_MET).
+- A1 merge SHA and freshly observed main: `cf64bf72ad7690c97e4ba5185ccdad548817b695`.
+- A1 retained path: `historical-audits/2026-12/2026-12-01-a1-month-start-source-custody.md`.
+- A1 retained blob: `763ff071be1d71087fdf2a9dc54f01b9cd499b28`; complete document reread after merge, original PARTIAL / BOUNDED_INHERITANCE and zero December Native credit retained.
+- Original A2 preview head: `c26aeef05ad9dfbc6319de00831de69aa75e1d7c`; original preview blob: `badb15b3af9d0e944c4a058de8f83028e83aa1b5`.
+- Rechecked 3/3 listed current input anchors against the nontruncated post-A1 tree; no mismatches. A1 is present at the exact reviewed blob.
+- Current dependency disposition: DEPENDENCY_MET / POST_MERGE_FRESH_READ_VERIFIED. The pending status above is the author-time state, not the current disposition.
+- Current relationship disposition: BOUNDED_DOCUMENTARY_REVIEW / MONTH_TO_DATE_OPEN; not full source recertification or scientific reproduction.
+- Scope judgment: Read retained integrated Daily: GB/T 48073-2026 effective date and observed current status are distinct from product conformance or deployment; exact portal transition timestamp remains unknown. November CLOSED is calendar/delivery accounting only, not technical certification. W49 and December remain OPEN; eight facets are one producer pack, not eight independent experiments.
+- December 2–31 remain NOT_DUE; November history and original producer failures remain intact. No new Native, Stage or periodic audit credit.
+- Source-access and execution claims above remain attributed to their original producer; cloud auditor did not rerun native code, external experiments or full test suites (NOT_EXECUTED).
+- New commit must descend from both the reviewed original preview head and the actual A1 merge; no force push or replacement PR.
+- Final head checks and GitHub merge receipt remain separate evidence, to be recorded on this PR after actual observation.
+- Rollback: normal revert of the bounded A2 delivery; do not rewrite A1 or original evidence.
