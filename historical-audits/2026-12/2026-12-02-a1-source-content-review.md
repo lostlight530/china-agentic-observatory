@@ -123,11 +123,13 @@
 ### reports/daily/2026/12/2026-12-01/README.md
 - Source: [fixed predecessor blob](https://github.com/lostlight530/china-agentic-observatory/blob/bac530459d50e1b9d47721a83a2f8bf3dd58deab/reports/daily/2026/12/2026-12-01/README.md)
 - Git blob: 39452af8a00bae9e2a85330e15aa601e91db3ed7
-- Role: governing/control/source context; not a December producer.
+- Role: dated Daily facet-pack navigation; not a governing contract or an additional integrated Daily producer.
 - Review scope: identity, declared scope, negative outcomes and claim/execution boundaries.
 - Disposition: NO_FOLLOW_UP / retain owning authority.
 - Evidence limit: byte custody does not establish external truth or original execution.
 - Change: no source rewrite; later state belongs in the separate relationship candidate.
+
+- Correction — 2026-12-03: classify this README as navigation of the original facet pack. File custody and bounded source review remain distinct; no extra Daily or facet execution credit is created.
 
 ### reports/monthly/2026/2026-12.md
 - Source: [fixed predecessor blob](https://github.com/lostlight530/china-agentic-observatory/blob/bac530459d50e1b9d47721a83a2f8bf3dd58deab/reports/monthly/2026/2026-12.md)
