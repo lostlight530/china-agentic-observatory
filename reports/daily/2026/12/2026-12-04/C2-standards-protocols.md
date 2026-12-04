@@ -2,7 +2,7 @@
 
 - Native identity: china-native-daily-20261204 / facet C2.
 - Producer: Codex; Asia/Shanghai; bounded AS_OF source cut after 2026-12-04T04:12:59Z.
-- State: UNKNOWN.
+- Original early-cut state: UNKNOWN.
 - This facet is coverage within one integrated Daily, not a separate producer.
 
 ## Observation
@@ -23,3 +23,11 @@ Missing source coverage remains UNKNOWN rather than a positive no-change asserti
 UNKNOWN: Foreign SDK documentation is not a Chinese standard, normative MCP crosswalk or conformance result.
 Existing W49/December hypotheses remain OPEN. Source existence does not prove adoption, compliance, scientific validity or independent replication.
 [Integrated Daily](../2026-12-04.md); [facet index](README.md).
+
+## Later Dec04 correction / 后续补查纠正
+
+- Observation cutoff: 2026-12-04T08:09:48Z; current disposition: CURRENT_STATE_RECONFIRMED / NO_MATERIAL_CHANGE.
+- 复核既有标准的现行状态，不伪造 Dec04 新发布或协议符合性.
+- Source evidence: [S2](SOURCE_SUPPLEMENT.md#s2--agent-standard--智能体标准); original early-cut observations above are preserved, not the current coverage assessment.
+- Missing collection is not an unsearchable fact. External runtime / benchmark validation: NOT_EXECUTED.
+- Same Daily and facet identity; no extra producer or research-execution credit.
