@@ -20,6 +20,8 @@ SAMR 11-24 发布会报告国际标准研制、外文版和试点；本轮重读
 Source IDs: S2 in [integrated primary-source list](../2026-12-01.md#8primary-sources--一手来源)
 This workstream inherits the named source lineage; it does not add an independent source by being a separate file
 
+12月4日后续取得（非原始观察时点）：科技部[发布消息](https://most.gov.cn/kjbgz/202611/t20261130_197735.html)日期为11月30日17:00；国家科技伦理委员会人工智能伦理分委员会编制的智能机器人研发伦理指引供科研机构及人员参考。不是12月1日新发布、强制标准或产品验收；附件全文未读。
+
 ## Judgment and Next Trigger / 判断与下一触发
 继续追踪有编号、有版本的正式制度对象和实施回执
 

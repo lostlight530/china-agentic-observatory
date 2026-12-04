@@ -20,6 +20,8 @@ Classification: OFFICIAL_FACT / OUTCOME_UNKNOWN
 Source IDs: S4 in [integrated primary-source list](../2026-12-01.md#8primary-sources--一手来源)
 This workstream inherits the named source lineage; it does not add an independent source by being a separate file
 
+12月4日后续取得（非原始观察时点）：教育部[11月30日发布消息](https://hudong.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html)说明素养框架强调人类主导，设置价值观、知识、技能、思维四维共12项指标。政策目标与学校真实应用和成效应分开，不推断实施率。
+
 ## Judgment and Next Trigger / 判断与下一触发
 跟踪可核产品级授权、拒绝、撤销与效果恢复
 

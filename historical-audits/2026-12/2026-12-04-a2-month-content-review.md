@@ -331,11 +331,8 @@ Each entry records current main identity and its relation to today's A1 input cu
 
 ## Counterevidence and period decisions
 
-- Source publisher count is not the number of files, languages, tasks or repositories citing it.
-- New MCP documents concern verifiable principal and repeatable-effect contracts, not newly observed host adoption.
-- Repeated local controls add a dated observation, not a new independent mechanism or scientific reproduction.
-- A nonempty named memory selfcheck is scoped to that memory store; equal counts do not establish persistent continuity.
-- KL, topology, documentary validation, CodeQL and delivery check different predicates.
+- Later Dec04 retrieval adds MOST robotics ethics guidance, MOE AI literacy framework and the nine-department urban-governance opinion to the corresponding Dec01–03 owners. Dec04 supplement separately records five source objects. Policy goals, public consultation, standard status and participant claims are not actual adoption or compliance.
+- Unsearched populations are coverage gaps; access failure requires an attempted acquisition, and UNKNOWN refers to a specific unresolved proposition. Preserve original cuts and distinguish later retrieval dates from publication dates.
 - W49 Nov30–Dec06 remains OPEN; current closed-week settlement is NOT_DUE.
 - December natural month and Dec01–15 semimonthly FINAL are NOT_DUE.
 - December D7/D10/D14/D30 windows have not reached their cutoffs; no manufactured audit credit.
@@ -344,12 +341,12 @@ Each entry records current main identity and its relation to today's A1 input cu
 
 ## Seven-axis acceptance at authoring
 
-- TASK_COMPLETENESS: refreshed declared December corpus and accepted today's owner outputs; scientific coverage remains explicitly scoped.
-- NUMERIC_GATE: this original A2 independently requires final GitHub additions >=100; no cross-PR aggregation.
+- TASK_COMPLETENESS: declared December corpus refreshed; landscape coverage remains PARTIAL_SOURCE_COVERAGE, not an exhaustive source denominator.
+- NUMERIC_GATE: original [#367](https://github.com/lostlight530/china-agentic-observatory/pull/367) subsequently merged with 360 additions (MET); later corrections do not contribute.
 - SEMANTIC_QUALITY: source custody, concrete accepted-output links and evidence boundaries; no invented claims or experiments.
 - DEPENDENCY: MET, actual original A1 merge and current-main full-content fresh read.
-- DELIVERY: candidate at authoring; final head, actual merge and additions retained separately after delivery.
-- MAIN_RETENTION: inputs refreshed; this new A2 requires post-merge verification.
+- DELIVERY: candidate at authoring; original [#367](https://github.com/lostlight530/china-agentic-observatory/pull/367) subsequently merged. This in-place refinement creates no new A2 credit.
+- MAIN_RETENTION: original A2 retained in main; subsequent revised bytes require their own readback. The earlier per-file blob inventory is author-time, not the current inventory.
 - EXECUTION_VALIDATION: actual source/custody/native records only; absent CI is not CI PASS.
 
 ## Risk, rollback and next trigger
@@ -362,7 +359,7 @@ Next daily cycle reopens eligibility and fresh remote facts rather than reusing 
 ## Later same-day correction / 后续同日纠正
 
 - Later collection cutoff: 2026-12-04T08:09:48Z; original A1/A2 cutoffs, merge identities and original additions remain unchanged.
-- The original per-file blob inventory above is an author-time inventory, not the final current bytes after this correction.
+- The original per-file blob inventory above is an author-time inventory, not the final current bytes after this correction. Dec01–03 integrated reports and selected facets are subsequently refined in place with later retrieval dates and owning SOP sections; follow the current Daily links for those revised bytes. W49 and December rolling owners reflect 5/7 and 4/31 retained dates respectively; both remain OPEN.
 - Corrected owner: [Dec04 integrated Daily](../../reports/daily/2026/12/2026-12-04.md), [facet index](../../reports/daily/2026/12/2026-12-04/README.md), [source supplement](../../reports/daily/2026/12/2026-12-04/SOURCE_SUPPLEMENT.md), and [current month navigation](../../reports/daily/2026/12/README.md).
 - C1–C8 receive explicitly dated source dispositions; the integrated report now follows China DAILY_SOP rather than Global headings.
 - Main delivery was accepted; research scope remains bounded, with no external model/benchmark/deployment execution.
