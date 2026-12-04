@@ -2,7 +2,7 @@
 
 - Native identity: china-native-daily-20261204 / facet C8.
 - Producer: Codex; Asia/Shanghai; bounded AS_OF source cut after 2026-12-04T04:12:59Z.
-- State: PARTIAL_SOURCE_COVERAGE.
+- Original early-cut state: PARTIAL_SOURCE_COVERAGE.
 - This facet is coverage within one integrated Daily, not a separate producer.
 
 ## Observation
@@ -23,3 +23,11 @@ Missing source coverage remains UNKNOWN rather than a positive no-change asserti
 PARTIAL_SOURCE_COVERAGE: Retain prior Chinese source observations at their original dates; two foreign documentation objects cannot close domestic normative or deployment questions.
 Existing W49/December hypotheses remain OPEN. Source existence does not prove adoption, compliance, scientific validity or independent replication.
 [Integrated Daily](../2026-12-04.md); [facet index](README.md).
+
+## Later Dec04 correction / 后续补查纠正
+
+- Observation cutoff: 2026-12-04T08:09:48Z; current disposition: CORRECTED_SOURCE_COVERAGE / NO_EXTERNAL_EXECUTION.
+- 纠正检索不足，不把补查写成独立生产或把来源存在写成科研验证.
+- Source evidence: [S1–S5](SOURCE_SUPPLEMENT.md); original early-cut observations above are preserved, not the current coverage assessment.
+- Missing collection is not an unsearchable fact. External runtime / benchmark validation: NOT_EXECUTED.
+- Same Daily and facet identity; no extra producer or research-execution credit.

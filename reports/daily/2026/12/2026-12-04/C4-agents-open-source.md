@@ -2,7 +2,7 @@
 
 - Native identity: china-native-daily-20261204 / facet C4.
 - Producer: Codex; Asia/Shanghai; bounded AS_OF source cut after 2026-12-04T04:12:59Z.
-- State: BOUNDED_COMPARATOR.
+- Original early-cut state: BOUNDED_COMPARATOR.
 - This facet is coverage within one integrated Daily, not a separate producer.
 
 ## Observation
@@ -23,3 +23,11 @@ Missing source coverage remains UNKNOWN rather than a positive no-change asserti
 BOUNDED_COMPARATOR: The external MCP credential/retry documentation supplies comparison questions, not verified Astron or Nexent behavior.
 Existing W49/December hypotheses remain OPEN. Source existence does not prove adoption, compliance, scientific validity or independent replication.
 [Integrated Daily](../2026-12-04.md); [facet index](README.md).
+
+## Later Dec04 correction / 后续补查纠正
+
+- Observation cutoff: 2026-12-04T08:09:48Z; current disposition: ATTRIBUTED_RELEASE_ACCOUNT.
+- 发布参与方提供事件证据，不自动证明开源代码、许可证或生产能力.
+- Source evidence: [S4](SOURCE_SUPPLEMENT.md#s4--agent-operating-system--智能体系统); original early-cut observations above are preserved, not the current coverage assessment.
+- Missing collection is not an unsearchable fact. External runtime / benchmark validation: NOT_EXECUTED.
+- Same Daily and facet identity; no extra producer or research-execution credit.

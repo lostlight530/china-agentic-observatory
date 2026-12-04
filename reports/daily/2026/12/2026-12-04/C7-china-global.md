@@ -2,7 +2,7 @@
 
 - Native identity: china-native-daily-20261204 / facet C7.
 - Producer: Codex; Asia/Shanghai; bounded AS_OF source cut after 2026-12-04T04:12:59Z.
-- State: BOUNDED_COMPARISON.
+- Original early-cut state: BOUNDED_COMPARISON.
 - This facet is coverage within one integrated Daily, not a separate producer.
 
 ## Observation
@@ -23,3 +23,11 @@ Missing source coverage remains UNKNOWN rather than a positive no-change asserti
 BOUNDED_COMPARISON: Compare principal, tool/resource permission and receiver-enforced effect identity as separate layers; no ecosystem ranking or maturity equivalence.
 Existing W49/December hypotheses remain OPEN. Source existence does not prove adoption, compliance, scientific validity or independent replication.
 [Integrated Daily](../2026-12-04.md); [facet index](README.md).
+
+## Later Dec04 correction / 后续补查纠正
+
+- Observation cutoff: 2026-12-04T08:09:48Z; current disposition: OBSERVATORY_ANALYSIS.
+- 国内政策窗口、标准状态、项目发布与外部 SDK 文档属于不同证据层，不能据此排名或宣称同等成熟.
+- Source evidence: [S1–S5](SOURCE_SUPPLEMENT.md); original early-cut observations above are preserved, not the current coverage assessment.
+- Missing collection is not an unsearchable fact. External runtime / benchmark validation: NOT_EXECUTED.
+- Same Daily and facet identity; no extra producer or research-execution credit.

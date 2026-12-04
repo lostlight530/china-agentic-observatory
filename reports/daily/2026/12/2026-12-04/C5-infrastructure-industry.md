@@ -2,7 +2,7 @@
 
 - Native identity: china-native-daily-20261204 / facet C5.
 - Producer: Codex; Asia/Shanghai; bounded AS_OF source cut after 2026-12-04T04:12:59Z.
-- State: UNKNOWN.
+- Original early-cut state: UNKNOWN.
 - This facet is coverage within one integrated Daily, not a separate producer.
 
 ## Observation
@@ -23,3 +23,11 @@ Missing source coverage remains UNKNOWN rather than a positive no-change asserti
 UNKNOWN: No new China compute, chip, dataset or industrial deployment evidence was collected; do not label the landscape unchanged.
 Existing W49/December hypotheses remain OPEN. Source existence does not prove adoption, compliance, scientific validity or independent replication.
 [Integrated Daily](../2026-12-04.md); [facet index](README.md).
+
+## Later Dec04 correction / 后续补查纠正
+
+- Observation cutoff: 2026-12-04T08:09:48Z; current disposition: EXTERNAL_CLAIM / NOT_INDEPENDENTLY_VERIFIED.
+- 作者披露系统设计和硬件比较，未执行硬件或吞吐量验证.
+- Source evidence: [S3](SOURCE_SUPPLEMENT.md#s3--model-and-systems--模型与系统); original early-cut observations above are preserved, not the current coverage assessment.
+- Missing collection is not an unsearchable fact. External runtime / benchmark validation: NOT_EXECUTED.
+- Same Daily and facet identity; no extra producer or research-execution credit.
