@@ -10,7 +10,7 @@
 灵玑OS保留Dec04发布参与方记录，不把外国SDK补丁当成国内产品实现证明. ADK本日恢复/策略复制问题仅作为国内智能体持久任务设计的比较维度.
 
 ## Source and proposition authority / 来源与命题
-[prior domestic owning record](../2026-12-04.md); [ADK restore](https://github.com/google/adk-python/commit/b207369167d22d59c8c4e4f5b355335959e1fbf6); [ADK copy](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241)
+[Tongtech prior participant account](https://www.tongtech.com/newsDetail/102588.html); [ADK restore](https://github.com/google/adk-python/commit/b207369167d22d59c8c4e4f5b355335959e1fbf6); [ADK copy](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241)
 First-party source authority applies only to the described proposition; author benchmark claims remain attributed.
 Publication, document date, commit time, observation and deployment are separate dates.
 
