@@ -24,3 +24,12 @@
 - [Dec04 integrated Daily](2026-12-04.md) · [facet index](2026-12-04/README.md) · [same-day source correction](2026-12-04/SOURCE_SUPPLEMENT.md)
 - Original Dec04 [#366](https://github.com/lostlight530/china-agentic-observatory/pull/366) accepted; later source correction is the same Daily, not a fifth integrated date or another producer.
 - Four December Daily dates retained. Earlier candidate / NOT_DUE wording describes historical cuts, not current delivery. Dec05–31 NOT_DUE; W49 and December OPEN.
+
+
+## Current continuation — 2026-12-05 AS_OF
+
+- [Dec05 integrated Daily](2026-12-05.md), 8 facets as one Daily, plus owning facet index.
+- Prior Dec01–04 retained from exact preflight main f3f9958ce583eecefa43ec582f792bd6df6c8b25; this delivery adds fifth December date upon acceptance.
+- Calendar coverage upon acceptance: December5/31; W49 Nov30–Dec05 =6/7; Dec06 NOT_DUE. Week and month OPEN, not FINAL.
+- 北京申报窗口与城市治理文件目标/日期、既有标准与模型状态分层；不把政策目标当现实成效.
+- Existing hypotheses remain OPEN; no new durable H, experiment or Special credit from this navigation update.
