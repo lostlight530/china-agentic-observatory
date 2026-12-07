@@ -24,3 +24,10 @@ December1..2 original cuts and failures remain intact.
 Seek object/version-matched primary evidence before promoting the unknown dimension.
 [W49](../../../../weekly/2026/2026-W49.md) remains OPEN; no duplicated weekly producer.
 No runtime, formal data, Actions, frontend, source registry or historical-body changes.
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[Nexent 配置](https://github.com/ModelEngine-Group/nexent/pull/4514)
+- 判断与改判条件：分开部分模型删除、全部不可用及工具依赖被删三种情形；原作者测试叙述不是本仓复验

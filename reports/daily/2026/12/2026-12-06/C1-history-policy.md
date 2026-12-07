@@ -30,3 +30,10 @@ Known source reuse does not add independent corroboration.
 Coverage is selected and bounded; unsearched populations remain UNKNOWN, not proven unchanged.
 Retest requires exact object/version and direct run/state/acceptance evidence for any proposed maturity promotion.
 This file is a facet of one integrated Daily, not another producer or execution window.
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[北京受理通知](https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261204_4967597.html)
+- 判断与改判条件：北京通知支持公开受理窗口；获得资金或项目运行另需具名公示与验收

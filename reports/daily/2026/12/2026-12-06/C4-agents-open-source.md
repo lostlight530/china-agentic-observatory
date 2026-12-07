@@ -30,3 +30,10 @@ Known source reuse does not add independent corroboration.
 Coverage is selected and bounded; unsearched populations remain UNKNOWN, not proven unchanged.
 Retest requires exact object/version and direct run/state/acceptance evidence for any proposed maturity promotion.
 This file is a facet of one integrated Daily, not another producer or execution window.
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[SQLite 空值提交](https://github.com/openai/openai-agents-python/commit/f5b9a6e8a1efd5d8fe8f3407ac1bce84775ae158)、[MCP 断连诊断](https://github.com/openai/openai-agents-python/commit/c2c518f991c0abe0df97289a05f2f6cf0d11a1e3)、[工作目录提交](https://github.com/openai/openai-agents-python/commit/1fe17dafefd1e72bc99410cb6171d1c6e4cb97e0)
+- 判断与改判条件：三条均为 OpenAI 工程比较；国内实现须用具名版本与可追溯运行回执另证
