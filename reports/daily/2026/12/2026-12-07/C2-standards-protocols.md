@@ -9,7 +9,7 @@
 全国标准信息平台当前显示 GB/T 48073-2026 现行，发布日期 08-28，实施日期 12-01；这是本次读到的状态，不推定门户精确切换时刻、产品合规或国际互认
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

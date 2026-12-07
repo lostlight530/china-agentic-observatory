@@ -9,7 +9,7 @@
 北京申报通知公开于 12-04，受理期 12-04 10:00 至 12-27 12:00；今日重读确认文本窗口，不证明获批、拨款或项目运行
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

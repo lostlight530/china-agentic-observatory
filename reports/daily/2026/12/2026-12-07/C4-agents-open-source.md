@@ -9,7 +9,7 @@
 OpenAI 固定源码限制批次快速路径的类型域、同一 Agent 和唯一 ID，重连后 direct call 仍需显式 list_tools；这些海外源码不证明国内产品已实现相同机制
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

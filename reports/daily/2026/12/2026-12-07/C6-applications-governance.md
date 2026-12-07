@@ -9,7 +9,7 @@
 政策安全评估、数据治理与可信可控要求属于要求和目标；具体场景的效果、合规和安全恢复需要独立项目回执
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

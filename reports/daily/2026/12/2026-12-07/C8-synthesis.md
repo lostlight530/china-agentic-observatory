@@ -9,7 +9,7 @@
 把可确认的标准号、当前状态和日期写明，不再将本次已取回字段统称 UNKNOWN；精确门户转换、独立部署与效果回执仍未验证
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

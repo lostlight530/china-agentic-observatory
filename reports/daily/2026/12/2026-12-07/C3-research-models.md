@@ -9,7 +9,7 @@
 官方科技门户 12-03 的 MindMem 条目是项目发布线索，文章与发布者表述不等于独立 MemReal-Bench 复现；本轮未核实其运行结果，不能把同源转载当第二个模型证据
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

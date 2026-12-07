@@ -9,7 +9,7 @@
 城市治理意见保留基础信息库、数据集、模型与智能体建设方向及 2030 目标；没有从该文件推出新增算力、项目验收或部署规模
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

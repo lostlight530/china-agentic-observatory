@@ -9,7 +9,7 @@
 国内标准现行、政策受理和国际 SDK 实现修补是不同成熟度对象；术语相近不构成规范 crosswalk、同一任务结果或国家层面能力对比
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证
