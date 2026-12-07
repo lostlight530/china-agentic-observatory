@@ -169,3 +169,7 @@ Current primary-month file count: September 10, October 10, November 10 = 30. 7 
 | 2026-11-18 | [Hy4 flash：开放权重、推理架构与任务成本](./2026-11-18-special-hy4-flash-open-weight-serving.md) | 2026-W47 |
 | 2026-11-20 | [全国生成式AI备案与登记：9—10月统计公告](./2026-11-20-special-national-ai-filing-counts.md) | 2026-W47 |
 | 2026-11-24 | [AI 国际标准化：项目状态与跨体系互通](./2026-11-24-special-ai-international-standardization-briefing.md) | 2026-W48 |
+
+## Actual Dec07 weekly transition
+- [W49](2026-W49.md): bounded settlement completed with all four hypotheses OPEN and gaps explicit
+- [W50](2026-W50.md): Monday opening after actual accepted Dec07 Daily; later dates NOT_DUE
