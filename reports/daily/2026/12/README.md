@@ -33,3 +33,9 @@
 - Calendar coverage upon acceptance: December5/31; W49 Nov30–Dec05 =6/7; Dec06 NOT_DUE. Week and month OPEN, not FINAL.
 - 北京申报窗口与城市治理文件目标/日期、既有标准与模型状态分层；不把政策目标当现实成效.
 - Existing hypotheses remain OPEN; no new durable H, experiment or Special credit from this navigation update.
+
+## Current retained navigation — 2026-12-07 AS_OF
+- [Dec06 integrated Daily](2026-12-06.md) · [facet index](2026-12-06/README.md) retained before this delivery
+- [Dec07 integrated Daily](2026-12-07.md) · [facet index](2026-12-07/README.md) proposed in this original Daily PR
+- December 7/31 logical dates on acceptance; all 8 facets remain one producer per date
+- Earlier Dec05 and Dec06 NOT_DUE text is historical; December OPEN, no full-day/month-final certificate
