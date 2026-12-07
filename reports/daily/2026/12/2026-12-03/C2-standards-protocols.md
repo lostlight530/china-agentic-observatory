@@ -24,3 +24,10 @@ December1..2 original cuts and failures remain intact.
 Seek object/version-matched primary evidence before promoting the unknown dimension.
 [W49](../../../../weekly/2026/2026-W49.md) remains OPEN; no duplicated weekly producer.
 No runtime, formal data, Actions, frontend, source registry or historical-body changes.
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[Astron 路由](https://github.com/iflytek/astron-agent/pull/1868)、[Nexent 配置](https://github.com/ModelEngine-Group/nexent/pull/4514)
+- 判断与改判条件：两条是项目源码，不是标准来源；需要标准号及版本、条款映射和独立符合性回执

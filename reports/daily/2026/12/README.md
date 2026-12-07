@@ -39,3 +39,19 @@
 - [Dec07 integrated Daily](2026-12-07.md) · [facet index](2026-12-07/README.md) proposed in this original Daily PR
 - December 7/31 logical dates on acceptance; all 8 facets remain one producer per date
 - Earlier Dec05 and Dec06 NOT_DUE text is historical; December OPEN, no full-day/month-final certificate
+
+## Coverage reconciliation 2026-12-07
+
+在本轮固定的已合并基线 c89616f039972486b9d7e87efa83f62a3eb8ff9b，12/01–07 的 7 份综合日报与 56 个分面均已留存；[12/07 原始 Daily PR #382](https://github.com/lostlight530/china-agentic-observatory/pull/382) 已合并，「proposed」是原交付语境
+
+| 日期 | 综合日报与分面入口 | 复核处置 |
+| --- | --- | --- |
+| 2026-12-01 | [Daily](2026-12-01.md) · [分面](2026-12-01/README.md) | 标准实施与实际执行已分列，保留已有来源锚点 |
+| 2026-12-02 | [Daily](2026-12-02.md) · [分面](2026-12-02/README.md) | 国内标准状态与海外 SDK 对照已分列，后补来源不回填 |
+| 2026-12-03 | [Daily](2026-12-03.md) · [分面](2026-12-03/README.md) | 补政策未知、Astron 路由与 Nexent 配置的证据定位 |
+| 2026-12-04 | [Daily](2026-12-04.md) · [分面](2026-12-04/README.md) | 已有五组后补来源及分面回链，不复制 |
+| 2026-12-05 | [Daily](2026-12-05.md) · [分面](2026-12-05/README.md) | 已有申报、模型版本与城市治理对账，保留原证据 |
+| 2026-12-06 | [Daily](2026-12-06.md) · [分面](2026-12-06/README.md) | 补每分面的来源适用范围，避免把共用链接当 corroboration |
+| 2026-12-07 | [Daily](2026-12-07.md) · [分面](2026-12-07/README.md) | 补逐项改判条件，保留原 as-of 状态 |
+
+日期覆盖不是信源穷尽、实验次数或验证比例；每个日期仍只有一个综合日报

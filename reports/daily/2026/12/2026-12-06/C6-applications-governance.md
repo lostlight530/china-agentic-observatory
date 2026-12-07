@@ -30,3 +30,10 @@ Known source reuse does not add independent corroboration.
 Coverage is selected and bounded; unsearched populations remain UNKNOWN, not proven unchanged.
 Retest requires exact object/version and direct run/state/acceptance evidence for any proposed maturity promotion.
 This file is a facet of one integrated Daily, not another producer or execution window.
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[城市治理意见](https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_pc.html)
+- 判断与改判条件：政策评估与备案要求不等于效果；需具体场景的评估对象、指标及安全事件回执

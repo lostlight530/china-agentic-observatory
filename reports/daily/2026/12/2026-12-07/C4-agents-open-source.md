@@ -19,3 +19,10 @@ Missing stronger evidence is not measured zero or confirmed absence
 
 ## Handoff / 交接
 Retain applicable W49 questions for W50; no source independence from repeating this facet or translating it
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[会话批次提交](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92)、[MCP 重连说明](https://github.com/openai/openai-agents-python/commit/b5814b418b6fbd806b68ee9dd1e1c966b949bebf)
+- 判断与改判条件：只作海外比较。国内要改判，需具名 SDK 的批次行为记录及重连后重新发现工具的同版本回执

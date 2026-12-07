@@ -24,3 +24,10 @@ December1..2 original cuts and failures remain intact.
 Seek object/version-matched primary evidence before promoting the unknown dimension.
 [W49](../../../../weekly/2026/2026-W49.md) remains OPEN; no duplicated weekly producer.
 No runtime, formal data, Actions, frontend, source registry or historical-body changes.
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[城市治理意见](https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_pc.html)
+- 判断与改判条件：城市治理意见是 12/04 后补取得的政策文本，不能回填至原截点；确认政策转移仍需同一对象的权威时点记录
