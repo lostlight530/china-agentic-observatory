@@ -203,3 +203,14 @@ Actual later source reading; original access and issuer independence not inferre
 - [Hy4 flash：开放权重、推理架构与任务成本](reports/weekly/2026/2026-11-18-special-hy4-flash-open-weight-serving.md) — 腾讯混元；Hugging Face; https://github.com/Tencent-Hunyuan/Hy4-flash ; https://huggingface.co/tencent/Hy4-flash/commits/main.
 - [全国生成式AI备案与登记：9—10月统计公告](reports/weekly/2026/2026-11-20-special-national-ai-filing-counts.md) — 国家网信办；江苏网信网转发; https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm ; https://www.jswx.gov.cn/fwhd/tzgg/202611/t20261120_1373587.shtml.
 - [AI 国际标准化：项目状态与跨体系互通](reports/weekly/2026/2026-11-24-special-ai-international-standardization-briefing.md) — 国家市场监督管理总局; https://www.samr.gov.cn/xw/xwfbt/art/2026/art_7aa3b165c4114ac1ac910a34f8fca79e.html.
+
+## 2026-12-10 exact-object anchors
+
+- [OpenAI approval source](https://github.com/openai/openai-agents-python/commit/2cfb142f25edf88acab0ed29d6d08ec1b102cff7)
+- [OpenAI trace source](https://github.com/openai/openai-agents-python/commit/0b61afb89e726bc9d9e45b6a4d6299d4020a9b6e)
+- [MS-Agent commit, Dec10 04:36:27 Shanghai](https://github.com/modelscope/ms-agent/commit/0d581a39ce653c6601e5a163cf9e8d265f8d664d)
+- [NDA original notice, Dec08](https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_mobile.html)
+- [arXiv 2612.05127v2, revised Dec04](https://arxiv.org/abs/2612.05127v2)
+- [Official directory, observed Dec10; secondary to listed issuers](https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/)
+
+Known families retain their original lineage. New fixed objects and one process notice do not multiply independent corroboration. The paper is a preprint/versioned abstract observation, not peer-review or implementation acceptance.

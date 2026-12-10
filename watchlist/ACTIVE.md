@@ -175,3 +175,7 @@ FAMILY_PROXIMITY != FORMAL_CROSSWALK
 - **求索 4.0:** identify released toolkit version/source, evaluation dataset/workloads, metric definitions and an independently rerunnable case. Media-attributed pilot claims remain conditional.
 - **2030 adoption target:** seek an exact denominator, Agent-vs-assistant ontology, baseline and measured reporting series for the National Informationization Fifteenth FYP; strategy does not equal adoption measured.
 - September [Special](../reports/weekly/2026/2026-09-special-event-reconciliation-2026-11-02.md) and October [Special](../reports/weekly/2026/2026-10-special-event-reconciliation-2026-11-02.md) are non-canonical research updates; original SAMR status conflict and gap dates remain intact.
+
+## 2026-12-10 scoped evidence follow-up
+
+Within the existing recovery/implementation questions, obtain current owner scope and an authoritative receiver outcome alongside pending/held markers. Require original standard/model/clinical objects for directory leads; consultation receipt does not settle final normative status. No new canonical H number is assigned by this handoff.
