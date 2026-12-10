@@ -30,6 +30,9 @@ Do not infer an exact transition timestamp from a later current-state observatio
 
 ## Verification performed
 
+- Scope and reviewed revision (path/workflow, on-demand or scheduled, and exact reviewed commit; mark stale if the head moves):
+- Review role (same producer / independent reviewer / not reviewed; use a public role label):
+
 List source checks, repository checks, link/version checks, registry checks, or other review actually performed.
 
 ## Known limits / unresolved evidence
