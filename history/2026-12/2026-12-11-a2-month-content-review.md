@@ -796,8 +796,8 @@ W50 five-date coverage and December eleven-date coverage remain OPEN. Domestic/g
 - NUMERIC_GATE: original final-head additions must independently reach >=100 before merge; corrections never backfill another PR's count
 - SEMANTIC_QUALITY: five repository-specific month relations above carry source/execution/custody differences; this register does not claim one discovery per line
 - DEPENDENCY: original A1 actual head, merge, additions and retained blob are named above, rather than a guessed number or local-only candidate
-- DELIVERY: this original A2 PR/head/merge will be recorded only after actual acceptance, not predicted inside the report
-- MAIN_RETENTION: exact body comparison on fresh main remains a separate post-merge condition
+- DELIVERY: Original A2 [#406](https://github.com/lostlight530/china-agentic-observatory/pull/406) merged at 2026-12-11T01:46:36Z; final head `06ad39dc0f2653f5aa78f604abd712963f8a4a0d`, merge `9ebb34f5bf78ff2519544219af393a41bae3f461`, 804 original additions (numeric gate met; not a scientific acceptance result)
+- MAIN_RETENTION: Before this follow-up, main at [`9ebb34f`](https://github.com/lostlight530/china-agentic-observatory/commit/9ebb34f5bf78ff2519544219af393a41bae3f461) retained the original A2 body byte-for-byte (Git blob `33353fbc6bb49a311f27fd2f3226abb376b96818`). This receipt changes only the handoff, not the period, findings or original submission
 - EXECUTION_VALIDATION: reuse retained same-day actual local results only for their named inputs; no unexecuted external SDK, production effect or scientific test is labelled PASS
 - W50/December remain OPEN; D7/D10 keep original cut and delivery. D14/D30 are not due and are not created early
 - No historical body, archive, dependency, lock, workflow, permission, frontend, database or other contributor PR is changed by this report
