@@ -18,3 +18,9 @@ Evidence class: BOUNDED_ANALYSIS / UNKNOWN_RETAINED
 - [LobsterAI current first release entry](https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.11): GitHub published_at remains Dec11 15:22:08 UTC, publisher's sync/recovery claims not independently run
 
 [Integrated report](../2026-12-14.md)
+
+## 12 月 14 日证据复核补记 / Evidence follow-up
+
+用三个命题对齐上游材料：MS-Agent 二维码变更只支持社区入口资产更新；Qwen-SVG 的固定提交支持特定默认分支对象复核；LobsterAI 发行对象支持发布身份与时间。若要核验真实恢复，至少要让版本、运行尝试和实际接收端状态指向同一产品，不能把海外 SDK 的 retrieve 文档拿来补作国内产品回执
+
+这是对已有五项证据的判别框架，不改变原始观测截止点，不新增运行或端侧测量
