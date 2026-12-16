@@ -892,3 +892,7 @@
 
 ## Acceptance boundary
 Measure original A2 additions, merge and retention independently. This structural review is not a replay of source experiments or historical scheduler execution.
+
+## Same-day source-support correction — 2026-12-16
+
+WEAKENED / CORRECTED_INTERPRETATION: C5 and the integrated December 16 Daily earlier attributed an August Token-metering pilot to the [December 4 MIIT interpretation](https://www.miit.gov.cn/jgsj/xgj/gzdt/art/2026/art_6d361085b8c9420c9d21dd6985b75eec.html). The full linked interpretation concerns IDC billing management and does not state that pilot date. The unsupported claim is withdrawn in both current projections. Original #427 and this A2's original cutoff/blob register remain historical identities; the later correction does not backfill source support, runtime verification or original additions. Standards work is not evidence of cross-model metering equivalence or measured deployment.

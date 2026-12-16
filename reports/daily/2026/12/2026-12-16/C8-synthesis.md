@@ -4,7 +4,7 @@ Observation cutoff: 2026-12-16T02:07:02.109Z · Asia/Shanghai logical date
 
 ## Observation and boundary / 观察与边界
 
-模型权重、应用可用、Harness 实现与外部生效是四种状态。用固定版本、权限设置、一次尝试和具名结果复核，不把同厂发行公告和权重仓当两个验证者
+模型权重、应用可用、Harness 实现与外部生效是四种状态.用固定版本、权限设置、一次尝试和具名结果复核，不把同厂发行公告和权重仓当两个验证者
 
 Separate weight, availability, harness implementation and effect. Use a fixed version and a named attempt; publisher artifacts are not independent replication
 

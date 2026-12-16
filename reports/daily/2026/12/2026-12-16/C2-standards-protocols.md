@@ -4,7 +4,7 @@ Observation cutoff: 2026-12-16T02:07:02.109Z · Asia/Shanghai logical date
 
 ## Observation and boundary / 观察与边界
 
-没有采集到新发布标准或条款级符合性报告。Harness 配置模板是本地实现接口，不是国家标准；厂商 Token 统计不自动等价
+没有采集到新发布标准或条款级符合性报告.Harness 配置模板是本地实现接口，不是国家标准；厂商 Token 统计不自动等价
 
 No newly published standard was verified in this limited scan. A local profile template and vendor token units do not establish standardization
 
