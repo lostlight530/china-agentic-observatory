@@ -4,7 +4,7 @@ Observation cutoff: 2026-12-16T02:07:02.109Z · Asia/Shanghai logical date
 
 ## Observation and boundary / 观察与边界
 
-计算机操作能力取决于模型、代理框架、权限和交互对象。无具名部署、独立回执或用户成效；下一步看同一输入下人工拒绝、超时和中断恢复
+计算机操作能力取决于模型、代理框架、权限和交互对象.无具名部署、独立回执或用户成效；下一步看同一输入下人工拒绝、超时和中断恢复
 
 No named deployment or outcome receipt was obtained; compare help granted, operator denial, timeout and recovery at fixed inputs
 

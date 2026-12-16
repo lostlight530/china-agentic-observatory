@@ -4,7 +4,7 @@ Observation cutoff: 2026-12-16T02:07:02.109Z · Asia/Shanghai logical date
 
 ## Observation and boundary / 观察与边界
 
-Harness rc.2 是预发布，不是 GA；GitHub 发布记录与固定提交可复核。有配置入口和签名不等于权限行为、人工批准或完成回执已实测
+Harness rc.2 是预发布，不是 GA；GitHub 发布记录与固定提交可复核.有配置入口和签名不等于权限行为、人工批准或完成回执已实测
 
 The harness is a prerelease with a configuration surface and signed helper described in release notes. Neither proves actual permission enforcement or task completion
 
