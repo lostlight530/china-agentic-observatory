@@ -5,7 +5,7 @@ Producer: Relay / HUMAN_REQUESTED_MANUAL; source read cutoff 2026-12-13T12:25:27
 
 ## Observation / 可证实内容
 
-新增结论限于元数据和证据边界：逐条生效、tag 与 publish 字段、政策落款与报道时点分别记录。不能将新检索升级为新发生或运行已验收
+新增结论限于元数据和证据边界：逐条生效、tag 与 publish 字段、政策落款与报道时点分别记录. 不能将新检索升级为新发生或运行已验收
 
 ## Evidence boundary / 不支持的结论
 

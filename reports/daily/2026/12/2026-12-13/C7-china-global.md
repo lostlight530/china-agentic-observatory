@@ -5,7 +5,7 @@ Producer: Relay / HUMAN_REQUESTED_MANUAL; source read cutoff 2026-12-13T12:25:27
 
 ## Observation / 可证实内容
 
-可对比四种证据颗粒度：标准附件的事项与实施日期、协议规范、API 发布日志和托管目录。它们对应不同批准或运营主体，不是国别跑分
+可对比四种证据颗粒度：标准附件的事项与实施日期、协议规范、API 发布日志和托管目录. 它们对应不同批准或运营主体，不是国别跑分
 
 ## Evidence boundary / 不支持的结论
 
