@@ -5,7 +5,7 @@ Producer: Relay / HUMAN_REQUESTED_MANUAL; source read cutoff 2026-12-13T12:25:27
 
 ## Observation / 可证实内容
 
-百炼目录对 `qwen4-35b-a3b` 按中国内地、国际和 Global 维度分别列出服务范围。CIM/BIM/IoT 对接属于城市治理意见提出的数据底座方向
+百炼目录对 `qwen4-35b-a3b` 按中国内地、国际和 Global 维度分别列出服务范围. CIM/BIM/IoT 对接属于城市治理意见提出的数据底座方向
 
 ## Evidence boundary / 不支持的结论
 

@@ -5,7 +5,7 @@ Producer: Relay / HUMAN_REQUESTED_MANUAL; source read cutoff 2026-12-13T12:25:27
 
 ## Observation / 可证实内容
 
-两条 LobsterAI Release 的标记分别为 2026.12.9 与 2026.12.11，但都由 GitHub 于 12 月 11 日发布，相差 32 分 25 秒。后者说明云同步开关启用时的 Agent 配置同步及会话恢复维护；只支持项目发行与作者行为说明
+两条 LobsterAI Release 的标记分别为 2026.12.9 与 2026.12.11，但都由 GitHub 于 12 月 11 日发布，相差 32 分 25 秒. 后者说明云同步开关启用时的 Agent 配置同步及会话恢复维护；只支持项目发行与作者行为说明
 
 ## Evidence boundary / 不支持的结论
 
