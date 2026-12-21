@@ -1,5 +1,10 @@
 > [!NOTE]
 
+## 2026-12-21｜国际对照当前锚点 / Current comparator
+
+- 当前国际对照为 [IETF AgentProto 用例与需求 -01](https://datatracker.ietf.org/doc/html/draft-ietf-agentproto-usecases-requirements-01)。[Datatracker 历史](https://datatracker.ietf.org/doc/draft-ietf-agentproto-usecases-requirements/history/) 记录 12 月 8 日已发布新修订，正文日期 12 月 9 日；12 月 21 日观察为工作组活跃 Internet-Draft，拟 Informational
+- 下面的 -00 是 12 月 1 日历史对照，本条不改写其当时状态。IETF 草案不是国内法、已发布 RFC 或符合性证据
+
 ## 2026-12-01｜Exact-object current status
 - Existing C-SAMR-GBT48073-2026｜publication 2026-08-28, effective 2026-12-01, current portal 现行｜https://std.samr.gov.cn/gb/search/gbDetailed?id=5A13050B025F303FE06397BE0A0ADA7D
 - This updates the current projection, preserves earlier 即将实施 observations, and does not establish portal-transition timestamp, product conformity, implementation coverage or equivalence with Agent protocols
