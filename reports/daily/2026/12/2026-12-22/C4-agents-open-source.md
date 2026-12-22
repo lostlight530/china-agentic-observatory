@@ -7,7 +7,7 @@ Cutoff: 2026-12-22T03:35:12Z / 11:35:12 Asia/Shanghai
 
 ## 本轮直接观察
 
-Qwen Fast path 的动态导入目标从 commands/serve.js 移到 serve/web-shell-browser.js，CLI 与 daemon 边界拆开，测试继续核对参数。同日 Nexent KnowledgeSources 定义 expected_revision 为 64 位十六进制，sources 上限 1000、source_key 唯一
+Qwen Fast path 的动态导入目标从 commands/serve.js 移到 serve/web-shell-browser.js，CLI 与 daemon 边界拆开，测试继续核对参数. 同日 Nexent KnowledgeSources 定义 expected_revision 为 64 位十六进制，sources 上限 1000、source_key 唯一
 
 ## 继承与限制
 
