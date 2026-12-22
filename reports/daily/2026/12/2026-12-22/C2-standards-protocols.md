@@ -7,7 +7,7 @@ Cutoff: 2026-12-22T03:35:12Z / 11:35:12 Asia/Shanghai
 
 ## 本轮直接观察
 
-MCP SDK ElicitResult.content 对字符串列表设置每字段 1000 项的上限，两条解析路径的测试区分 1000 与 1001。IETF -01 仍是 informational 意向稿，不是 RFC
+MCP SDK ElicitResult.content 对字符串列表设置每字段 1000 项的上限，两条解析路径的测试区分 1000 与 1001. IETF -01 仍是 informational 意向稿，不是 RFC
 
 ## 继承与限制
 
