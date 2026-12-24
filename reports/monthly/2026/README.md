@@ -1,5 +1,9 @@
 # 2026 Monthly Canonical Index / 2026 月报规范索引
 
+## 2026-12-24｜当前远端回读 / Current accepted readback
+
+[December](2026-12.md) OPEN：合并主干留存24/31日期，Dec24 部分日，Dec25–31 NOT_DUE；W49–51 已有界结算，[W52](../../weekly/2026/2026-W52.md) OPEN。下列旧候选截点保留原时点，不代表当前合并状态或独立验证
+
 ## 2026-12-01｜当前月度路由
 - [November](2026-11.md): CLOSED for calendar/delivery, 30 original dates；source/semantic quality limits remain
 - [December](2026-12.md): OPEN through Dec01 candidate；W49 crosses Nov30..Dec06 and remains OPEN

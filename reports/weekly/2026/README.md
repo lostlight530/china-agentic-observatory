@@ -1,5 +1,9 @@
 # 2026 Weekly Canonical Index / 2026 周报规范索引
 
+## 2026-12-24｜当前远端回读 / Current accepted readback
+
+[W52](2026-W52.md) 已于 Dec24 实际迟开，4/7 日期留存，Dec24 为部分日，Dec25–27 NOT_DUE；[W51](2026-W51.md) 有界结算与四项 OPEN 假设保留；下列日期化检查点归历史，不回填周一执行
+
 ## 2026-12-21｜当前周度结算 / Latest settlement
 
 [W51](2026-W51.md) 已按 7/7 日期的实际保管证据有界结算；Dec20 截点后未覆盖，四项假设保持 OPEN。Dec21 属于 W52。以下原有检查点为历史

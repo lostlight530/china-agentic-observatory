@@ -159,3 +159,7 @@ YYYY-MM-DD-reconciliation-YYYY-MM-DD.md
 ```
 
 Preserve the original checkpoint as point-in-time evidence.
+
+## Dated reconciliation / 迟后对账
+
+- [Dec01–15 reconciliation — actual Dec24](2026-12-15-reconciliation-2026-12-24.md): current deep documentary review, original Dec15 run UNKNOWN, not backfilled
