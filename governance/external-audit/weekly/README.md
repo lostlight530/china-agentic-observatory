@@ -113,3 +113,7 @@ YYYY-Www-reconciliation-YYYY-MM-DD.md
 ```
 
 Never rewrite a merged weekly audit to make an earlier run appear to have known later facts.
+
+## Dated reconciliation / 迟后对账
+
+- [W51 reconciliation — actual Dec24](2026-W51-reconciliation-2026-12-24.md): current documentary review of older W51; original W51 run UNKNOWN, not backfilled
