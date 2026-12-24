@@ -1,11 +1,11 @@
 # China Agentic Observatory
 
 
-## Current observation / 当前观察 — 2026-12-23 AS_OF
+## Current observation / 当前观察 — 2026-12-24 AS_OF
 
-- [Latest integrated Daily](reports/daily/2026/12/2026-12-23.md) · [分面入口](reports/daily/2026/12/2026-12-23/README.md)
-- [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 FINAL, 7/7 dated records with partial-day gaps](reports/weekly/2026/2026-W51.md)
-- [December current view](reports/monthly/2026/2026-12.md), OPEN; 23/31 retained dates in candidate tree, partial Dec23
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-24.md) · [分面入口](reports/daily/2026/12/2026-12-24/README.md)
+- [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 FINAL, 7/7 dated records with partial-day gaps](reports/weekly/2026/2026-W51.md) · [W52 OPEN](reports/weekly/2026/2026-W52.md)
+- [December current view](reports/monthly/2026/2026-12.md), OPEN; 24/31 retained dates in candidate tree, partial Dec24
 
 - [12 月 19 日后继：工信部试点来源与 Qwen 上游检查复核 / Source and CI correction](history/2026-12/2026-12-19-miit-pilot-and-managed-agent-successor.md)
 
