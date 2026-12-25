@@ -219,3 +219,8 @@ Actual later source reading; original access and issuer independence not inferre
 - [Official directory, observed Dec10; secondary to listed issuers](https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/)
 
 Known families retain their original lineage. New fixed objects and one process notice do not multiply independent corroboration. The paper is a preprint/versioned abstract observation, not peer-review or implementation acceptance.
+
+## 2026-12-25 source admission — Qwen Code v0.31.1
+
+- C-QWEN-CODE-V0-31-1 | C2 | GitHub release 495826059, published 2026-12-24T08:30:07Z, tag commit `e8b2ced961d3bcc49f4fcbc6960ad2d49ecabad7`, observed 2026-12-25T02:44:44Z; release-not-draft and source identity only, no deployment/runtime certification | https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1
+- Same issuer source relations: #21873 merged `07b1685575d26534a16696dea1b0bf4bcd52e0f8` message receipt, #22110 merged `d729996522730b917c982347317f203c5cab1351` stages, #22022 merged `adb5428a48a4c52a419b825282d3b74e56c6c9f1` gateway; these are related source changes, not independent replication
