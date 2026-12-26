@@ -224,3 +224,8 @@ Known families retain their original lineage. New fixed objects and one process 
 
 - C-QWEN-CODE-V0-31-1 | C2 | GitHub release 495826059, published 2026-12-24T08:30:07Z, tag commit `e8b2ced961d3bcc49f4fcbc6960ad2d49ecabad7`, observed 2026-12-25T02:44:44Z; release-not-draft and source identity only, no deployment/runtime certification | https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1
 - Same issuer source relations: #21873 merged `07b1685575d26534a16696dea1b0bf4bcd52e0f8` message receipt, #22110 merged `d729996522730b917c982347317f203c5cab1351` stages, #22022 merged `adb5428a48a4c52a419b825282d3b74e56c6c9f1` gateway; these are related source changes, not independent replication
+
+## 2026-12-26 fixed-source admission
+
+- QwenLM/qwen-code #21898, merged 2026-12-26T01:06:06Z, fixed commit `4679c1b1359c7a0f54c80ee2267383d35d59709d`, observed 2026-12-26T02:26:28.828Z; metadata and source diff only, no upstream invocation or adoption evidence | https://github.com/QwenLM/qwen-code/commit/4679c1b1359c7a0f54c80ee2267383d35d59709d
+- QwenLM/qwen-code #22494, merged 2026-12-25T23:46:05Z, fixed commit `28a0eb4f4a48abb3b2570e0960841f142535b4f9`, observed 2026-12-26T02:26:28.828Z; metadata and source diff only, no upstream invocation or adoption evidence | https://github.com/QwenLM/qwen-code/commit/28a0eb4f4a48abb3b2570e0960841f142535b4f9
