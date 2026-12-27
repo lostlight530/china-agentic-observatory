@@ -16,7 +16,8 @@ Monthly = long-horizon compression / correction
 
 Current navigation is maintained in the time-scoped canonical indexes instead of duplicated here:
 
-- [`2026 年 9 月日报索引`](./daily/2026/09/README.md)
+- [December 2026 Daily Index / 2026 年 12 月日报索引](./daily/2026/12/README.md) — current month / 当前月
+- [`2026 年 9 月日报索引`](./daily/2026/09/README.md) — historical index / 历史索引
 - [`2026 周报规范索引`](./weekly/2026/README.md)
 - [`2026 月报规范索引`](./monthly/2026/README.md)
 
