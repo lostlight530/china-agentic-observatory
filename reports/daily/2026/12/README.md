@@ -1,5 +1,12 @@
 # 2026-12 China Daily Index
 
+## Current retained coverage — 2026-12-27 accepted AS_OF
+
+- [Integrated Daily](2026-12-27.md) / [facets](2026-12-27/README.md)
+- December OPEN; 27/31 dated artifacts retained at [576ecfcd](https://github.com/lostlight530/china-agentic-observatory/commit/576ecfcdea85a7d4111324689165b9d8462ae9a3), Dec27 partial; [W52 OPEN](../../../weekly/2026/2026-W52.md), 7/7 dated coverage only
+- Earlier checkpoints below remain historical, not the current projection
+
+
 ## Current retained coverage — 2026-12-26 AS_OF
 
 - [Integrated Daily](2026-12-26.md) / [facets](2026-12-26/README.md)
