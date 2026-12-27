@@ -1,5 +1,10 @@
 # 2026 Monthly Canonical Index / 2026 月报规范索引
 
+## 2026-12-27｜当前主干回读 / Current accepted readback
+
+[December](2026-12.md) OPEN：在 [576ecfcd](https://github.com/lostlight530/china-agentic-observatory/commit/576ecfcdea85a7d4111324689165b9d8462ae9a3) 留存27/31日期，27日部分日，28–31 NOT_DUE；W49–51有界结算，[W52](../../weekly/2026/2026-W52.md) OPEN；不是自然月最终结算或独立验收。下列截点保留历史
+
+
 ## 2026-12-24｜当前远端回读 / Current accepted readback
 
 [December](2026-12.md) OPEN：合并主干留存24/31日期，Dec24 部分日，Dec25–31 NOT_DUE；W49–51 已有界结算，[W52](../../weekly/2026/2026-W52.md) OPEN；下列旧候选截点保留原时点，不代表当前合并状态或独立验证

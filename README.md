@@ -1,5 +1,13 @@
 # China Agentic Observatory
 
+## Current observation / 当前观察 — 2026-12-27 accepted AS_OF
+
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
+- [W51 bounded settlement](reports/weekly/2026/2026-W51.md) · [W52 OPEN](reports/weekly/2026/2026-W52.md): 7/7 dated artifacts, Dec27 partial
+- [December current view](reports/monthly/2026/2026-12.md): 27/31 retained dated artifacts at [576ecfcd](https://github.com/lostlight530/china-agentic-observatory/commit/576ecfcdea85a7d4111324689165b9d8462ae9a3); Dec28–31 NOT_DUE; not a final settlement
+- Earlier dated checkpoints below retain their original observation and delivery states; subsequent presentation repairs do not change fixed original source identities
+
+
 
 ## Current observation / 当前观察 — 2026-12-26 AS_OF
 
