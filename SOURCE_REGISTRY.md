@@ -1,9 +1,17 @@
 > [!NOTE]
 
+## 2026-12-27｜Registry identity reconciliation / 来源身份对账
+
+Updated through: **2026-12-27** (scoped durable source admission, Asia/Shanghai date; not a full registry census, external-world cutoff, or state-transition timestamp)
+
+- C2 project source — ModelScope MS-Agent repository ID `674153903`; on December 27 inspected the parent/diff and relevant source/test definitions for [#1101 / `0ca9999`](https://github.com/modelscope/ms-agent/commit/0ca999972ac312c39c863c6d3500ae40e5acd50a) (2026-12-15 15:36:58 UTC), [#1112 / `1a792e4`](https://github.com/modelscope/ms-agent/commit/1a792e4f6891949927a330943370902b8f6f3228) (2026-12-16 22:24:54 UTC), and [#1135 / `e25a786`](https://github.com/modelscope/ms-agent/commit/e25a7864623a7186406982bd6d788854401d5054) (2026-12-23 11:17:56 UTC), followed by the fixed current source [`3e75043770012ea291af50a330b35d48d279802f`](https://github.com/modelscope/ms-agent/tree/3e75043770012ea291af50a330b35d48d279802f). These are one project lineage, not three independent confirmations
+- [Current controller](https://github.com/modelscope/ms-agent/blob/3e75043770012ea291af50a330b35d48d279802f/ms_agent/session/input_controller.py) blob `b982131b66be84d84d40bf7844f1e075ad9c4e10`; [test definitions](https://github.com/modelscope/ms-agent/blob/3e75043770012ea291af50a330b35d48d279802f/tests/session/test_input_controller.py) blob `46fa71b520fb2e8d7637aec5992c50c0ad0116d2`. Scope: source replay of pending/delivered projection and recovery/attachment boundary; no installed-build run, external effect verification or deployment claim
+- 中文：本次按需登记已建卡项目的后继源码身份和时间，属于 `PROJECT_FACT / SOURCE_INSPECTED`；既有12月10日原始身份及证据保留，未执行上游测试，不作成熟度提升；见 [对象卡](entities/README.md#ms-agent-session-queue-and-history-successor) 与 [关系图](maps/README.md#ms-agent-session-queue-and-history-successor)
+
 ## 2026-12-21｜国际对照当前锚点 / Current comparator
 
-- 当前国际对照为 [IETF AgentProto 用例与需求 -01](https://datatracker.ietf.org/doc/html/draft-ietf-agentproto-usecases-requirements-01)。[Datatracker 历史](https://datatracker.ietf.org/doc/draft-ietf-agentproto-usecases-requirements/history/) 记录 12 月 8 日已发布新修订，正文日期 12 月 9 日；12 月 21 日观察为工作组活跃 Internet-Draft，拟 Informational
-- 下面的 -00 是 12 月 1 日历史对照，本条不改写其当时状态。IETF 草案不是国内法、已发布 RFC 或符合性证据
+- 当前国际对照为 [IETF AgentProto 用例与需求 -01](https://datatracker.ietf.org/doc/html/draft-ietf-agentproto-usecases-requirements-01)；[Datatracker 历史](https://datatracker.ietf.org/doc/draft-ietf-agentproto-usecases-requirements/history/) 记录 12 月 8 日已发布新修订，正文日期 12 月 9 日；12 月 21 日观察为工作组活跃 Internet-Draft，拟 Informational
+- 下面的 -00 是 12 月 1 日历史对照，本条不改写其当时状态；IETF 草案不是国内法、已发布 RFC 或符合性证据
 
 ## 2026-12-01｜Exact-object current status
 - Existing C-SAMR-GBT48073-2026｜publication 2026-08-28, effective 2026-12-01, current portal 现行｜https://std.samr.gov.cn/gb/search/gbDetailed?id=5A13050B025F303FE06397BE0A0ADA7D
@@ -25,7 +33,7 @@
 ## 2026-11-25 SAMR AI international-standardization briefing — first observed 2026-11-25
 - C-SAMR-AI-INTL-STANDARDIZATION-2026-11-24 | C0 | SAMR official press conference with SAMR, MIIT, Shanghai SAMR and CESI speakers | event_date 2026-11-24 morning | publication_date 2026-11-24 17:00 Asia/Shanghai | first_observed_at 2026-11-25 10:20 Asia/Shanghai | speakers report 29 basic common and 49 industry-application international standards under development, 15 AI national-standard foreign-language editions published, 78 national standards planned for translation into 12 languages, five FTZ standardization pilots, an ITU embodied-intelligence focus group and Shanghai AI Lab's science-agent interoperability specification under development | https://www.samr.gov.cn/hd/zxft/art/2026/art_1fe10d5e599e49209fd5191ba1159e00.html
 - Source boundary: one official press-conference event and one government-source lineage; speaker metrics and the claimed EU use of ISO/IEC 5259-4:2024 were not independently verified in this pass; no exact IDs/statuses for the 29/49 projects, no published science-agent specification, no formal MCP/A2A crosswalk, no deployment or conformance evidence
-- Updated through: **2026-11-25** (latest durable source admission observed 2026-11-25 10:20 Asia/Shanghai; registry admission cutoff is not an external state-transition date)
+- Historical checkpoint — Updated through: **2026-11-25** (latest durable source admission observed 2026-11-25 10:20 Asia/Shanghai; registry admission cutoff is not an external state-transition date)
 
 
 ## 2026-11-21 MIIT smart factory cultivation notice — earlier official publication discovered today
@@ -39,7 +47,7 @@
 - Different notice identities, same publisher lineage, specific annex standard numbers, publication/effective dates and implementation not yet verified, no formal crosswalk to GB/Z 220-2026 claimed
 - [Native observation](reports/daily/2026/11/2026-11-19.md)
 
-Updated through: **2026-11-25** (latest registry admission observed 2026-11-21 04:57:19 Asia/Shanghai; earlier 2026-11-14 Fujian source observation remains preserved in dated source records; this is a registry admission cutoff, not an external state-transition date)
+Historical checkpoint — Updated through: **2026-11-25** (latest registry admission observed 2026-11-21 04:57:19 Asia/Shanghai; earlier 2026-11-14 Fujian source observation remains preserved in dated source records; this is a registry admission cutoff, not an external state-transition date)
 
 | ID | Level | Source | Coverage | URL |
 |---|---|---|---|---|

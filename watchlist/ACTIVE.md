@@ -1,5 +1,11 @@
 # Active Watchlist / 活跃观察清单
 
+## 2026-12-27｜Scoped forward reading / 有界后继阅读
+
+- Existing [MS-Agent entity card](../entities/README.md#ms-agent-session-queue-and-history-successor) and [relation map](../maps/README.md#ms-agent-session-queue-and-history-successor) now retain the source-only successor of the December 10 checkpoint. A delivered journal entry is not a receiver effect receipt; shared scan code and context recovery call do not demonstrate successful restart or authorized recovery
+- The existing implementation/recovery questions, including C-W04/C-W05, remain OPEN. Keep the actual next test criterion: fixed-build replay, stable input/turn/message identifiers, authorization and revocation evidence, receiver-side effect receipt, and explicit failure trace. No new watch ID, full census, or maturity settlement
+- 中文：本次只补强既有对象的源码级证据及后续复验条件，不重新结算日报、周报或观察清单历史状态
+
 ## 2026-12-01｜Current bounded follow-up
 - C-W02/C-W05/C-W84 remain open at their existing scope；GB/T48073 is now effective/current as an exact object, not conformance or a universal Agent stack
 - H49-2 should next distinguish exact portal transition evidence from dated implementation and product-level authorization/revocation/compensation receipts
@@ -24,7 +30,7 @@
 
 - 2026-11-04 current-state successor: C-W31 的 GB/T 48562-2026 正式发布元数据已核实，历史 2026-09-15 与 2026-11-03 状态观察保留，发布 != 实施 != 独立 conformance
 
-Updated: **2026-11-25 · SAMR international-standardization briefing first observed; C-W02/C-W05/C-W84 remain OPEN**
+Historical checkpoint — Updated: **2026-11-25 · SAMR international-standardization briefing first observed; C-W02/C-W05/C-W84 remain OPEN**
 
 > Historical `W35 PRIORITY` and `W36 PRIORITY` labels below are retained as provenance of earlier research pressure. They are not the current priority ranking. The W38 active shortlist appears after the full table.
 
