@@ -388,3 +388,9 @@ The current review rechecks the accepted A1 and the relevant source relationship
 ## Acceptance boundary
 
 The numeric additions gate measures the original PR, not research quality. Delivery, service checks, execution validation and scientific acceptance remain separate. Missing evidence remains unknown; unchanged sources are inherited relationships, not repeated experiments.
+
+## Later evidence — 2026-12-28 Asia/Shanghai
+
+The integrated Daily separates an incomplete group-selection draft from an intentional private setting. A missing choice cannot serve as an authorization decision. The session-compaction admission check concerns another boundary, not corroboration of that decision. C1–C8 are one observation; W53 and December remain open.
+
+Readback at `236876eb5408c27c9c111ade7e1d4398af2b8b75`: [#483](https://github.com/lostlight530/china-agentic-observatory/pull/483), [#484](https://github.com/lostlight530/china-agentic-observatory/pull/484). These later deliveries extend the evidence available after the cutoff, not the original register or execution credit. The original ordering remains PARTIAL; no independent rerun is claimed.
