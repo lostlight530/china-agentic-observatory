@@ -54,3 +54,22 @@ Separate `announced pilot -> procurement/contract -> installed service -> observ
 For reported efficiency or safety gains, retain a named comparator, evaluation window, measured population, data definition, source interests, adverse-event visibility and relevant regulatory context. Guidance or certification claims need actual identified evaluation criteria and scope; the mere existence of a safety policy does not show control effectiveness.
 
 **Counterexample:** a single hospital reports improved AI-assisted administrative processing. It cannot establish a nationwide clinical outcome, and the measured administrative metric cannot be converted into health safety or economic value without further evidence. Preserve geography, sector and outcome type rather than generalize a headline.
+
+## 行政治理序列的统计对象与制度迁移 / Administrative-series comparability
+
+The governance Special studies record distinct institutional objects, periods and authorities. A stable measurement unit is required before longitudinal comparison
+
+| Historical record | Object and reference date | Supported measurement | Excluded inference |
+| --- | --- | --- | --- |
+| [Jiangsu service registration, 2026-10-13](../reports/weekly/2026/2026-10-13-special-jiangsu-service-registration.md) | Provincial application/service registration through October 12 | 26 newly registered and 117 cumulative are flow and stock | Adding 26 to 117 as cumulative; national or active-user totals |
+| [Deep-synthesis algorithm filing, 2026-10-30](../reports/weekly/2026/2026-10-30-special-deep-synthesis-algorithm-filing.md) | Nineteenth filing batch; provider and support roles | Publication and change/cancellation obligations; batch count not obtained | Counting as generative application registrations or safety audits |
+| [Unified filing system, 2026-11-09](../reports/weekly/2026/2026-11-09-special-unified-ai-filing-system.md) | Administrative system migration; several filing categories | Announcement of launch and retirement of earlier portals | Merged object categories, successful record migration or service operation |
+| [National filing statistics, 2026-11-20](../reports/weekly/2026/2026-11-20-special-national-ai-filing-counts.md) | National series through October 31 | 133 newly filed services / 224 newly registered applications or functions; cumulative 1245 / 955 respectively | 2200 distinct deployed models/users; independent corroboration by repost |
+
+For a same-type stock series, `S(t1) = S(t0) + additions - removals + net revisions/reclassifications` holds only when stocks refer to the same population, geography and category. When only cumulative and newly added counts are published, a prior stock cannot be reconstructed as an observed historical value without the issuer's definitions and intervening removals/revisions. The national cumulative pair `(1245, 955)` should remain a pair: unique entity overlap is not given; adding a provincial total may duplicate national coverage
+
+A migration changes the administrative observation surface. Preserve pre/post registry object identities, category mappings, authorities, source revisions, observation times and cancellation/revision states before resuming comparison. A missing entry after migration may indicate an identifier change, query gap, cancellation, or unknown outcome; it is not a removal without authoritative transition evidence. An official repost can preserve accessible text from an unavailable issuer page, but it remains the same original statistic
+
+**中文｜研究判断**：新增登记是期间流量，累计登记是截至某时点的存量；行政系统迁移、登记对象和服务实际运行是不同观测层；江苏 26/117 与全国 133/224、1245/955 的对象分类、区域范围和统计截止日不能混合；未给出注销、修订或对象重叠信息时，不能将差值写成更早时点的实际观察；迁移前后还须核对对象标识、分类、主管机构和状态转换，缺失信息保留未知，不生成活跃用户、独立模型、部署率或技术安全结论
+
+本节从已有材料抽取长期统计方法；原始时间、状态和结论不变，未重新访问外部登记系统或逐行附件，也未验证实际平台迁移、运行或采用情况
