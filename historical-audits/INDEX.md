@@ -1,5 +1,13 @@
 # Historical independent audit archive — china-agentic-observatory
 
+## 2026-12-29 archive navigation — AS_OF
+
+29 logical dates of original independent A1/A2 documentary delivery (58 original records). The retained December 9 [A1 coverage successor](../history/2026-12/2026-12-09-a1-index-coverage-successor.md) is a separate correction, not another original. Navigation only; no new execution, audit or scientific admission.
+
+- Original dated A1 [file](2026-12/2026-12-29-a1-source-content-review.md) / [#488](https://github.com/lostlight530/china-agentic-observatory/pull/488); A2 [file](2026-12/2026-12-29-a2-month-content-review.md) / [#489](https://github.com/lostlight530/china-agentic-observatory/pull/489)
+- Periodic navigation: [D7](2026-12/2026-12-07-d7-periodic-as-of.md) · [D10](2026-12/2026-12-10-d10-periodic-as-of.md) · [D14](2026-12/2026-12-15-d14-dec01-14-pattern-review.md) · [D20](2026-12/2026-12-20-d20-manual-as-of.md) · [D28](2026-12/2026-12-28-d28-manual-as-of.md); [D28 delivery #486](https://github.com/lostlight530/china-agentic-observatory/pull/486) is a supplemental as-of audit, not a replacement of the registered D30 task
+- D14 was actually reviewed on December 15; its period is December 1–14. W53 and December OPEN, D30 NOT_DUE. Historical archive snapshots below retain their exact dates and classifications.
+
 This index documents existing archive classes; it is **not** a new audit, an original independent A1/A2 submission, a periodic D-task, or an execution receipt. The original dated documents remain at their existing canonical historical paths.
 
 ## Existing layout and semantic boundaries
