@@ -12,7 +12,7 @@
 
 - integrated_report: [2026-11-10.md](../2026-11-10.md)
 - weekly: [2026-W46 OPEN](../../../../weekly/2026/2026-W46.md)
-- monthly: [2026-11 OPEN](../../../../monthly/2026-11.md)
+- monthly: [2026-11 OPEN](../../../../monthly/2026/2026-11.md)
 - scope: 有界早间研究窗口，不覆盖全天且不替代未来 source updates
 - delivery: producer branch pending independent review, NOT_MERGED until verified
 

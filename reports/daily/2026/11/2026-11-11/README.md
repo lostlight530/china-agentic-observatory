@@ -12,7 +12,7 @@
 
 - integrated_daily: [2026-11-11.md](../2026-11-11.md)
 - weekly_owner: [2026-W46 OPEN](../../../../weekly/2026/2026-W46.md)
-- monthly_owner: [2026-11 OPEN](../../../../monthly/2026-11.md)
+- monthly_owner: [2026-11 OPEN](../../../../monthly/2026/2026-11.md)
 - actual_main_coverage_at_preflight: Nov01–10 ten merged native dates
 - branch_coverage: Nov11 eleventh native proposal, not merged
 - result: LATE_DISCOVERED_FIRST_PARTY_GOVERNANCE_AND_INDUSTRY_STANDARD
