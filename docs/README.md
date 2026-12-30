@@ -41,6 +41,10 @@ current merged main + current observatory contract
 
 本展示层不要求新增仓库自定义 GitHub Actions workflow；若使用 GitHub Pages，预期 publishing source 为 `main` + `/docs`；Pages Settings 属于发布配置，与研究 truth 分离
 
+## Display bounds / 展示容量
+
+The timeline shows at most the 14 latest date links from the discovered monthly index, not a cross-month history or a count of completed executions. The Watchlist shows at most 12 matching OPEN or STRENGTHENED table rows and excludes rows marked CLOSED. The Source Registry search matches text in parsed rows and displays at most 40 matches; the remaining matches are not evidence gaps. Follow the linked canonical sources for the complete records; these display limits are not research inclusion criteria.
+
 ## Accessibility
 
 使用原生 HTML landmarks / table semantics、可见键盘 focus、系统 light/dark preference 与 `prefers-reduced-motion`；证据和 lifecycle 状态同时保留文本标签，不依赖颜色单独传达含义
