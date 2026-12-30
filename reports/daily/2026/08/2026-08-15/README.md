@@ -16,4 +16,4 @@
 | C7 | [`C7-china-global.md`](./C7-china-global.md) | 不强造国际一一映射 |
 | C8 | [`C8-synthesis.md`](./C8-synthesis.md) | H7 细化与 H8 建立 |
 
-Weekly task: [`2026-W33 Saturday Checkpoint`](../../../weekly/2026/2026-W33-2026-08-15-progress.md)
+Weekly task: [`2026-W33 Saturday Checkpoint`](../../../../weekly/2026/2026-W33-2026-08-15-progress.md)

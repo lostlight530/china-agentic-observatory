@@ -16,4 +16,4 @@
 | C7 | [`C7-china-global.md`](./C7-china-global.md) | 中国网络层与全球应用协议层比较 |
 | C8 | [`C8-synthesis.md`](./C8-synthesis.md) | 从标准之桥到网络底座 |
 
-Weekly task: [`2026-W33 Opening Brief`](../../weekly/2026/2026-W33.md)
+Weekly task: [`2026-W33 Opening Brief`](../../../../weekly/2026/2026-W33.md)

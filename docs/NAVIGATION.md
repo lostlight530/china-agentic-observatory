@@ -1,6 +1,6 @@
 # Repository Navigation / 仓库导航
 
-本文件是有限导航，不建立第二套研究数据库，也不改变任何来源、对象、成熟度、证据或 correction 的权威。当前状态以仓库当前合并 main 和对应 machine contract 为准。
+本文件是有限导航，不建立第二套研究数据库，也不改变任何来源、对象、成熟度、证据或 correction 的权威；当前状态以仓库当前合并 main 和对应 machine contract 为准
 
 ## Current authority / 当前权威入口
 
