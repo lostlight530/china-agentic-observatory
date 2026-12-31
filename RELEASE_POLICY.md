@@ -88,3 +88,13 @@ The five release identities below complete the ten version records currently lin
 | [`v2026.12-20-d20-as-of-evidence-checkpoint`](https://github.com/lostlight530/china-agentic-observatory/releases/tag/v2026.12-20-d20-as-of-evidence-checkpoint) | 2026-12-20 | [`10.5281/zenodo.25440801`](https://doi.org/10.5281/zenodo.25440801) |
 
 This is a documentation update to the release lineage, not a new archive, release, or claim that every intervening `main` revision has been archived.
+
+## Latest verified archived checkpoint — 2026-12-31
+
+The eleventh archival release is [`v2026.12-31-evidence-snapshot`](https://github.com/lostlight530/china-agentic-observatory/releases/tag/v2026.12-31-evidence-snapshot), published 2026-12-31T08:21:01Z. The [exact tag reference](https://api.github.com/repos/lostlight530/china-agentic-observatory/git/ref/tags/v2026.12-31-evidence-snapshot) resolves to [`711968cf3beacb9413572c9071838e40f07075a3`](https://github.com/lostlight530/china-agentic-observatory/commit/711968cf3beacb9413572c9071838e40f07075a3).
+
+- Version DOI: [10.5281/zenodo.25827086](https://doi.org/10.5281/zenodo.25827086)
+- Concept DOI: [10.5281/zenodo.22791309](https://doi.org/10.5281/zenodo.22791309)
+- [DataCite version metadata](https://api.datacite.org/dois/10.5281/zenodo.25827086) and [family metadata](https://api.datacite.org/dois/10.5281/zenodo.22791309) establish the version-family relation and the exact release tag identity
+
+This is the recorded year-end software snapshot, not an annual research task or a natural-week/month settlement. January's subsequent main-branch records are not part of this archived version. Earlier dated release checkpoints retain their original scope; the family CFF and CodeMeta identifiers remain unchanged.

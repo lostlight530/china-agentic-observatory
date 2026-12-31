@@ -19,6 +19,7 @@
 - [Reports](../reports/README.md) — current report navigation
 - [Weekly reports](../reports/weekly/README.md) — canonical weekly report series
 - [Governance](../governance/README.md) — repository governance and review surfaces
+- [Historical independent audit index](../historical-audits/INDEX.md) — separate accepted audit and correction navigation
 
 ## Presentation boundary / 展示边界
 
