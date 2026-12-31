@@ -17,11 +17,11 @@ For current repository truth, follow the repository's native implementation, evi
 
 The repository has a public Zenodo software publication dated **2026-09-16**.
 
-- DOI: `10.5281/zenodo.22791309`
-- DOI resolver: `https://doi.org/10.5281/zenodo.22791309`
+- Software-family concept DOI: [10.5281/zenodo.22791309](https://doi.org/10.5281/zenodo.22791309)
+- Initial archived version DOI: [10.5281/zenodo.22791310](https://doi.org/10.5281/zenodo.22791310) — [`v2026.09-open-research-baseline`](https://github.com/lostlight530/china-agentic-observatory/releases/tag/v2026.09-open-research-baseline)
 - Code repository: `https://github.com/lostlight530/china-agentic-observatory`
 
-This DOI is an archival publication identifier, not a moving identifier for every later `main` revision. Later repository changes must not be represented as part of the archived publication unless a new archival release explicitly includes them.
+The concept DOI identifies the software family; the version DOI identifies the initial archived software publication, not a moving identifier for every later `main` revision. Later repository changes must not be represented as part of that archived version unless included in a separately identified archival release.
 
 A future archived release should preserve this record as point-in-time publication history and use its own confirmed release metadata. DOI presence, citation metadata, or archival availability does not by itself establish event timing, implementation maturity, policy deployment, source truth, scientific validity, or reproduction.
 
