@@ -43,7 +43,10 @@ current merged main + current observatory contract
 
 ## Display bounds / 展示容量
 
-The timeline shows at most the 14 latest date links from the discovered monthly index, not a cross-month history or a count of completed executions. The Watchlist shows at most 12 matching OPEN or STRENGTHENED table rows and excludes rows marked CLOSED. The Source Registry search matches text in parsed rows and displays at most 40 matches; the remaining matches are not evidence gaps. Follow the linked canonical sources for the complete records; these display limits are not research inclusion criteria.
+- **Timeline：** 单一已发现月份索引内最多显示最近14个不同的本地 Daily 日期链接，按日期升序展示并定位到固定仓库 revision；不代表跨月历史或已完成执行次数
+- **Watchlist：** 按解析行原有次序，最多显示12条 `Status` 字段含空白或斜线分隔的 OPEN、STRENGTHENED 状态且不含 CLOSED 状态的记录，只展示前四列
+- **Source Registry：** 查询先去首尾空白、转小写，再对解析单元格拼接文本匹配；按原有顺序展示前40条匹配记录，空查询匹配全部已解析行，超过40条时界面提示截断；Markdown 解析以首个竖线分隔行为表头、仅纳入后续同列数的非分隔行
+- 上述容量与解析规则属于表示层，而非科研纳入标准；未显示或未解析的记录本身不能证明信源缺失或证据缺口，应查阅原有 [Daily 索引](../reports/daily/)、[Watchlist](../watchlist/ACTIVE.md) 和 [Source Registry](../SOURCE_REGISTRY.md)
 
 ## Accessibility
 
