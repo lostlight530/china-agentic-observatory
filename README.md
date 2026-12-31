@@ -4,7 +4,7 @@
 
 - [Integrated Daily](reports/daily/2026/12/2026-12-31.md) · [Daily pack](reports/daily/2026/12/2026-12-31/README.md) — PARTIAL_DAY, observation cutoff `2026-12-30T16:22:42Z` UTC / Dec31 Asia/Shanghai
 - [W53](reports/weekly/2026/2026-W53.md) OPEN 4/7 candidate dates; Jan01–03 NOT_DUE at that cutoff; [W52](reports/weekly/2026/2026-W52.md) retains its bounded FINAL and gaps
-- [December](reports/monthly/2026/2026-12.md) OPEN 31/31 candidate date identities, not 31 complete days or a natural-month/year settlement; four H50 remain OPEN
+- [December](reports/monthly/2026/2026-12.md) OPEN 31/31 candidate date identities, not 31 complete days or a closed month; four H50 remain OPEN
 - [Historical audit index](historical-audits/INDEX.md) — separate A1/A2 documentary coverage; earlier dated sections below retain their own cutoffs
 
 ## 2026-12-30 AS_OF
@@ -89,10 +89,12 @@ A bilingual, source-grounded observatory for China's artificial-intelligence and
 - [Daily reports / 日报](./reports/daily/)
 - [Weekly research / 周报](./reports/weekly/)
 - [Monthly research / 月报](./reports/monthly/)
+- [Special research / 特殊事件专题](./reports/weekly/2026/README.md) — 9–11月保留30份文件（23篇独立专题、7份聚合对账），每个主要研究月份10份；12月及后续专题以该索引为准
+- [Event ledger / 事件账本](./ledger/events/2026.jsonl) — 结构化事件与观察记录，与Special文件计数分开
 
 ## Web Presentation / 展示层
 
-本仓的只读、Pages-ready research console 位于 [`docs/`](./docs/)；它从 current `main` 投影最新 Daily、canonical Weekly/Monthly 状态、C1–C8 handoff、Watchlist、Source Registry 与有边界的 Twin Observatory lens；
+本仓的[只读研究控制台](https://lostlight530.github.io/china-agentic-observatory/)由 GitHub Pages 发布 [`docs/`](./docs/)，基于已解析的 `main` 修订或明确标示的固定 fallback 投影最新 Daily、canonical Weekly/Monthly 状态、C1–C8 handoff、Watchlist、Source Registry 与 Twin Observatory 对照入口
 
 展示层**不拥有研究状态**，也不创建第二套 evidence database；canonical source 缺失时显示 unavailable，不反推 lifecycle 或 maturity；详见 [`docs/README.md`](./docs/README.md)；
 
@@ -101,7 +103,7 @@ A bilingual, source-grounded observatory for China's artificial-intelligence and
 仅在明确 404 或成功解析且无日报记录时回查较早月份；读取失败、索引格式异常及日期跨月时保留不可用状态，不能把旧日报误显示成当前最新日报
 
 
-首页不再硬编码“当前月份”“当前周”或最新结论；当前研究状态由 report indexes、Source Registry 与 Watchlist 自己拥有，从而让 README 保持长期稳定；
+Web 控制台运行时发现当前月份及其 ISO 周；README 上方日期化检查点保留各自观察截点，当前研究状态以 report indexes、Source Registry 和 Watchlist 为准
 
 ### Stage-data projection contract / 阶段数据投影契约
 
