@@ -150,6 +150,7 @@ Reuters reported that Tencent-backed Chinese AI chipmaker Enflame's Shanghai STA
 Source:
 
 - Reuters, 2026-09-02, `Tencent-backed Enflame IPO draws 6,109 times online demand`
+- 2026-12-31 later first-party recheck: [发行结果公告，9月8日，发行人及联席主承销商](https://static.cninfo.com.cn/finalpage/2026-09-08/1225552240.PDF#page=2) confirms approximately 6,109.34 times preliminary effective online demand and the 3,443,000-share reallocation. This is later documentary corroboration, not a 9/7 observation; the preliminary subscription multiple does not count financed production capacity or completed hardware delivery.
 
 ### BOUNDED COMMENTARY
 
@@ -251,6 +252,8 @@ Current disposition:
 
 `GEMINI_DISRUPTION_REPORTED / OFFICIAL_PLATFORM_INCIDENT_NOT_IDENTIFIED / DO_NOT_PROMOTE`
 
+2026-12-31 source-access recheck: the three original xAI incident URLs now redirect to generic incident-history views; current OpenAI/Anthropic status pages are rolling history surfaces, not fixed archival receipts. The Google product history still yielded no September 3 matching incident in the returned contents. Preserve the original observation and its conflict boundary; current accessibility neither proves the old incident details anew nor establishes their absence.
+
 ### BOUNDED COMMENTARY
 
 The correct conclusion is **not** “all frontier AI failed at once,” because no common root cause is established.
@@ -276,6 +279,7 @@ Reuters reported on 2026-09-03 that China unveiled a five-year plan to support t
 Source:
 
 - Reuters, 2026-09-03, `China to support 'little giants' and other emerging companies in plan to boost jobs and innovation`
+- 2026-12-31 later first-party recheck: [工信部等十部门通知](https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_80ce437ddf6b42c2915d30bc8876dde2.html) identifies 工信部联规函〔2026〕290号, signed September 1 and published September 3 at 09:26; the original five-year-plan context is now tied to a precise document, not a realized target or an independently observed September 3 execution.
 
 ### BOUNDED COMMENTARY
 

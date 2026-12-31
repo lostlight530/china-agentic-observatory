@@ -146,3 +146,7 @@ Standard Object != Nationwide Interoperability
 ```
 
 Existing W36-W38 special-event records and the SAMR current-state conflict history remain untouched.
+
+## 2026-12-31 current source reconciliation / 后续状态核查
+
+The two framework/platform objects in section 3 reached the recorded implementation date of 2026-12-01; direct official metadata rechecked on December 31 displays both as current recommended national standards: [GB/T 48073-2026](https://std.samr.gov.cn/gb/search/gbDetailed?id=5A13050B025F303FE06397BE0A0ADA7D) and [GB/T 48110-2026](https://std.samr.gov.cn/gb/search/gbDetailed?id=%2BU4CAPSJzlY%3D&mode=p) with publication 2026-08-28 and implementation 2026-12-01. Exact portal display transition remains unknown. See [December implementation Special](./2026-12-01-special-gbt48073-framework-effective.md); this does not supersede the September observation, nor establish product-level conformity
