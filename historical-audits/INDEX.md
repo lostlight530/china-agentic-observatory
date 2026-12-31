@@ -7,6 +7,11 @@
 - [January independent audit directory](2027-01/README.md) — navigation only; no A1/A2 or D-series audit result is created by this handoff
 - All historical cutoffs and original 2026 audit records below retain their identities and paths
 
+## 2027-01-01 archive navigation — AS_OF
+
+- Original [A1](2027-01/2027-01-01-a1-source-content-review.md): MONTH_START_EXCEPTION; January prior-day primary 0, 412 December register identities compared, 7 changed entries reread at `2026-12-31T16:29:57.892Z` UTC; current day excluded from primary admission
+- This navigation links the actual new audit; historical records and original cutoffs are unchanged
+
 ## 2026-12-31 archive navigation — AS_OF
 
 - Original dated [A1](2026-12/2026-12-31-a1-source-content-review.md) / [#503](https://github.com/lostlight530/china-agentic-observatory/pull/503) covers December 1–30 source content (direct byte inspection `2026-12-30T16:27:28Z UTC`); [A2](2026-12/2026-12-31-a2-month-content-review.md) / [#504](https://github.com/lostlight530/china-agentic-observatory/pull/504) reviews December 1–31 retained record relationships (relation check `2026-12-30T16:30:08Z` UTC). Both are separate from the [D30 phase audit](2026-12/2026-12-30-d30-periodic-as-of.md) and [Dec09 successor](../history/2026-12/2026-12-09-a1-index-coverage-successor.md)
