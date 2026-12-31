@@ -1,67 +1,8 @@
 # China Agentic Observatory
 
-## 2026-12-31 AS_OF
-
-- [Integrated Daily](reports/daily/2026/12/2026-12-31.md) · [Daily pack](reports/daily/2026/12/2026-12-31/README.md) — PARTIAL_DAY, observation cutoff `2026-12-30T16:22:42Z` UTC / Dec31 Asia/Shanghai
-- [W53](reports/weekly/2026/2026-W53.md) OPEN 4/7 candidate dates; Jan01–03 NOT_DUE at that cutoff; [W52](reports/weekly/2026/2026-W52.md) retains its bounded FINAL and gaps
-- [December](reports/monthly/2026/2026-12.md) OPEN 31/31 candidate date identities, not 31 complete days or a closed month; four H50 remain OPEN
-- [Historical audit index](historical-audits/INDEX.md) — separate A1/A2 documentary coverage; earlier dated sections below retain their own cutoffs
-
-## 2026-12-30 AS_OF
-
-[Integrated Daily](reports/daily/2026/12/2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:41.207Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
-
-
-## Current observation / 当前观察 — 2026-12-29 AS_OF
-
-- [Integrated Daily](reports/daily/2026/12/2026-12-29.md) · [分面入口](reports/daily/2026/12/2026-12-29/README.md) — PARTIAL_DAY
-- [W53](reports/weekly/2026/2026-W53.md) OPEN 2/7 on candidate acceptance，四项 H50 OPEN；[W52](reports/weekly/2026/2026-W52.md) 有界 FINAL 原缺口保留
-- [December](reports/monthly/2026/2026-12.md) OPEN 29/31 on candidate acceptance；30–31 NOT_DUE
-
-## Current observation / 当前观察 — 2026-12-28 AS_OF
-
-- [Integrated Daily](reports/daily/2026/12/2026-12-28.md) · [分面入口](reports/daily/2026/12/2026-12-28/README.md) — PARTIAL_DAY
-- [W52](reports/weekly/2026/2026-W52.md) FINAL with PARTIAL_DAY_GAPS; [W53](reports/weekly/2026/2026-W53.md) OPEN 1/7, four inherited H50 OPEN
-- [December](reports/monthly/2026/2026-12.md) OPEN 28/31 on candidate acceptance；29–31 NOT_DUE，不声明全日或独立验收
-
-## Current observation / 当前观察 — 2026-12-28 bounded settlement
-
-- [Latest retained Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
-- [W52 FINAL](reports/weekly/2026/2026-W52.md) with PARTIAL_DAY_GAPS: 7/7 dated artifacts, Dec27 cutoff 00:15:32 Asia/Shanghai; four H remain OPEN
-- [December OPEN](reports/monthly/2026/2026-12.md): 27/31 dated artifacts; Dec28 current day, 29–31 NOT_DUE. Bounded settlement does not imply new Daily, independent execution, external audit or accepted delivery
-
-## Current observation / 当前观察 — 2026-12-27 accepted AS_OF
-
-- [Latest integrated Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
-- [W51 bounded settlement](reports/weekly/2026/2026-W51.md) · [W52 OPEN](reports/weekly/2026/2026-W52.md): 7/7 dated artifacts, Dec27 partial
-- [December current view](reports/monthly/2026/2026-12.md): 27/31 retained dated artifacts at [576ecfcd](https://github.com/lostlight530/china-agentic-observatory/commit/576ecfcdea85a7d4111324689165b9d8462ae9a3); Dec28–31 NOT_DUE; not a final settlement
-- Earlier dated checkpoints below retain their original observation and delivery states; subsequent presentation repairs do not change fixed original source identities
-
-
-
-## Current observation / 当前观察 — 2026-12-26 AS_OF
-
-- [Latest integrated Daily](reports/daily/2026/12/2026-12-26.md) · [分面入口](reports/daily/2026/12/2026-12-26/README.md)
-- [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 FINAL, 7/7 dated records with partial-day gaps](reports/weekly/2026/2026-W51.md) · [W52 OPEN](reports/weekly/2026/2026-W52.md)
-- [December current view](reports/monthly/2026/2026-12.md), OPEN; 26/31 retained dates in candidate tree, partial Dec26
-
-- [12 月 19 日后继：工信部试点来源与 Qwen 上游检查复核 / Source and CI correction](history/2026-12/2026-12-19-miit-pilot-and-managed-agent-successor.md)
-
-Earlier dated entries preserve evidence at their respective cutoffs
-
-
-## Historical observation entry — 2026-12-09 AS_OF
-- [Dec09 integrated Daily](reports/daily/2026/12/2026-12-09.md), one producer with C1–C8 coverage
-- [W49 settlement with OPEN gaps](reports/weekly/2026/2026-W49.md) · [W50 bounded settlement](reports/weekly/2026/2026-W50.md)
-- [December rolling view](reports/monthly/2026/2026-12.md): nine integrated Daily dates retained, latest AS_OF; month OPEN
-- Dec09 Daily accepted in [#393](https://github.com/lostlight530/china-agentic-observatory/pull/393) at 2026-12-09 01:44:05 UTC; [merge `6d153a0`](https://github.com/lostlight530/china-agentic-observatory/commit/6d153a078239b9ab981ecb9602bae4ceddf6d199) records repository acceptance, not full-day closure or independent validation
-- [Current source/index coverage successor](history/2026-12/2026-12-09-a1-index-coverage-successor.md) is a correction, not Native production
-- Current routing does not retroactively alter old source or execution observations
-
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22791309.svg)](https://doi.org/10.5281/zenodo.22791309)
 
-### 中国人工智能与智能体前沿观察站
+## 中国人工智能与智能体前沿观察站
 
 > **One repository · One day · One integrated research report**  
 > **一仓 · 一日 · 一份完整研究报告**
@@ -69,6 +10,13 @@ Earlier dated entries preserve evidence at their respective cutoffs
 A bilingual, source-grounded observatory for China's artificial-intelligence and agentic-system landscape across history, policy, standards, research, open source, infrastructure, industry, applications, evaluation, and governance.
 
 本仓库是研究观察站，不是产品测试平台、能力认证机构、政策合规认证机构或全国部署状态数据库；
+
+## 2026-12-31 AS_OF
+
+- [Integrated Daily](reports/daily/2026/12/2026-12-31.md) · [Daily pack](reports/daily/2026/12/2026-12-31/README.md) — PARTIAL_DAY, observation cutoff `2026-12-30T16:22:42Z` UTC / Dec31 Asia/Shanghai
+- [W53](reports/weekly/2026/2026-W53.md) OPEN 4/7 candidate dates; Jan01–03 NOT_DUE at that cutoff; [W52](reports/weekly/2026/2026-W52.md) retains its bounded FINAL and gaps
+- [December](reports/monthly/2026/2026-12.md) OPEN 31/31 candidate date identities, not 31 complete days or a closed month; four H50 remain OPEN
+- [Historical audit index](historical-audits/INDEX.md) — separate A1/A2 documentary coverage; earlier dated sections below retain their own cutoffs
 
 ## Stable Research Entry Points / 长期研究入口
 
@@ -103,7 +51,7 @@ A bilingual, source-grounded observatory for China's artificial-intelligence and
 仅在明确 404 或成功解析且无日报记录时回查较早月份；读取失败、索引格式异常及日期跨月时保留不可用状态，不能把旧日报误显示成当前最新日报
 
 
-Web 控制台运行时发现当前月份及其 ISO 周；README 上方日期化检查点保留各自观察截点，当前研究状态以 report indexes、Source Registry 和 Watchlist 为准
+Web 控制台运行时发现当前月份及其 ISO 周；本页末尾历史检查点保留各自观察截点，当前研究状态以 report indexes、Source Registry 和 Watchlist 为准
 
 ### Stage-data projection contract / 阶段数据投影契约
 
@@ -191,16 +139,66 @@ same technology family != inherited maturity
 
 MIT License
 
-## Archived checkpoint — 2026-10-14
+## Historical observation checkpoints / 历史观察检查点
 
-[v2026.10-fourteen-day-evidence-checkpoint](https://github.com/lostlight530/china-agentic-observatory/releases/tag/v2026.10-fourteen-day-evidence-checkpoint) is archived as [10.5281/zenodo.23365548](https://doi.org/10.5281/zenodo.23365548). For the software-family concept DOI, earlier versions and exact-checkpoint citation, see [Release and Archival Policy](RELEASE_POLICY.md).
+下列为原日期化观察与归档记录，保留各自实际截止和验收状态，不替代本页最新记录
 
-## 2026-12-10 current handoff
+### 2026-12-30 AS_OF
 
-[Dec10 integrated Daily](reports/daily/2026/12/2026-12-10.md) retains C1–C8 coverage. One Daily; W50/December OPEN. Earlier dated routing remains its original cut.
+[Integrated Daily](reports/daily/2026/12/2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:41.207Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
 
+### Current observation / 当前观察 — 2026-12-29 AS_OF
 
-## 2026-12-12 AS_OF observation
+- [Integrated Daily](reports/daily/2026/12/2026-12-29.md) · [分面入口](reports/daily/2026/12/2026-12-29/README.md) — PARTIAL_DAY
+- [W53](reports/weekly/2026/2026-W53.md) OPEN 2/7 on candidate acceptance，四项 H50 OPEN；[W52](reports/weekly/2026/2026-W52.md) 有界 FINAL 原缺口保留
+- [December](reports/monthly/2026/2026-12.md) OPEN 29/31 on candidate acceptance；30–31 NOT_DUE
+
+### Current observation / 当前观察 — 2026-12-28 AS_OF
+
+- [Integrated Daily](reports/daily/2026/12/2026-12-28.md) · [分面入口](reports/daily/2026/12/2026-12-28/README.md) — PARTIAL_DAY
+- [W52](reports/weekly/2026/2026-W52.md) FINAL with PARTIAL_DAY_GAPS; [W53](reports/weekly/2026/2026-W53.md) OPEN 1/7, four inherited H50 OPEN
+- [December](reports/monthly/2026/2026-12.md) OPEN 28/31 on candidate acceptance；29–31 NOT_DUE，不声明全日或独立验收
+
+### Current observation / 当前观察 — 2026-12-28 bounded settlement
+
+- [Latest retained Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
+- [W52 FINAL](reports/weekly/2026/2026-W52.md) with PARTIAL_DAY_GAPS: 7/7 dated artifacts, Dec27 cutoff 00:15:32 Asia/Shanghai; four H remain OPEN
+- [December OPEN](reports/monthly/2026/2026-12.md): 27/31 dated artifacts; Dec28 current day, 29–31 NOT_DUE. Bounded settlement does not imply new Daily, independent execution, external audit or accepted delivery
+
+### Current observation / 当前观察 — 2026-12-27 accepted AS_OF
+
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
+- [W51 bounded settlement](reports/weekly/2026/2026-W51.md) · [W52 OPEN](reports/weekly/2026/2026-W52.md): 7/7 dated artifacts, Dec27 partial
+- [December current view](reports/monthly/2026/2026-12.md): 27/31 retained dated artifacts at [576ecfcd](https://github.com/lostlight530/china-agentic-observatory/commit/576ecfcdea85a7d4111324689165b9d8462ae9a3); Dec28–31 NOT_DUE; not a final settlement
+- Earlier dated checkpoints below retain their original observation and delivery states; subsequent presentation repairs do not change fixed original source identities
+
+### Current observation / 当前观察 — 2026-12-26 AS_OF
+
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-26.md) · [分面入口](reports/daily/2026/12/2026-12-26/README.md)
+- [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 FINAL, 7/7 dated records with partial-day gaps](reports/weekly/2026/2026-W51.md) · [W52 OPEN](reports/weekly/2026/2026-W52.md)
+- [December current view](reports/monthly/2026/2026-12.md), OPEN; 26/31 retained dates in candidate tree, partial Dec26
+
+- [12 月 19 日后继：工信部试点来源与 Qwen 上游检查复核 / Source and CI correction](history/2026-12/2026-12-19-miit-pilot-and-managed-agent-successor.md)
+
+Earlier dated entries preserve evidence at their respective cutoffs
+
+### 2026-12-12 AS_OF observation
 [Dec12 integrated Daily](reports/daily/2026/12/2026-12-12.md) — named source-object review and 8 facet handoffs, no new independent runtime evidence
 W50/December OPEN; twelve dated December Daily paths after acceptance, six W50 observation dates Dec07–12, not final settlement or independent replication count
 H50-3 unchanged/OPEN, no new registry ID or hypothesis promotion
+
+### 2026-12-10 current handoff
+
+[Dec10 integrated Daily](reports/daily/2026/12/2026-12-10.md) retains C1–C8 coverage. One Daily; W50/December OPEN. Earlier dated routing remains its original cut.
+
+### Historical observation entry — 2026-12-09 AS_OF
+- [Dec09 integrated Daily](reports/daily/2026/12/2026-12-09.md), one producer with C1–C8 coverage
+- [W49 settlement with OPEN gaps](reports/weekly/2026/2026-W49.md) · [W50 bounded settlement](reports/weekly/2026/2026-W50.md)
+- [December rolling view](reports/monthly/2026/2026-12.md): nine integrated Daily dates retained, latest AS_OF; month OPEN
+- Dec09 Daily accepted in [#393](https://github.com/lostlight530/china-agentic-observatory/pull/393) at 2026-12-09 01:44:05 UTC; [merge `6d153a0`](https://github.com/lostlight530/china-agentic-observatory/commit/6d153a078239b9ab981ecb9602bae4ceddf6d199) records repository acceptance, not full-day closure or independent validation
+- [Current source/index coverage successor](history/2026-12/2026-12-09-a1-index-coverage-successor.md) is a correction, not Native production
+- Current routing does not retroactively alter old source or execution observations
+
+### Archived checkpoint — 2026-10-14
+
+[v2026.10-fourteen-day-evidence-checkpoint](https://github.com/lostlight530/china-agentic-observatory/releases/tag/v2026.10-fourteen-day-evidence-checkpoint) is archived as [10.5281/zenodo.23365548](https://doi.org/10.5281/zenodo.23365548). For the software-family concept DOI, earlier versions and exact-checkpoint citation, see [Release and Archival Policy](RELEASE_POLICY.md).
