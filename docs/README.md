@@ -41,6 +41,13 @@ current merged main + current observatory contract
 
 本展示层不要求新增仓库自定义 GitHub Actions workflow；若使用 GitHub Pages，预期 publishing source 为 `main` + `/docs`；Pages Settings 属于发布配置，与研究 truth 分离
 
+## Display bounds / 展示容量
+
+- **Timeline：** 单一已发现月份索引内最多显示最近14个不同的本地 Daily 日期链接，按日期升序展示并定位到固定仓库 revision；不代表跨月历史或已完成执行次数
+- **Watchlist：** 按解析行原有次序，最多显示12条 `Status` 字段含空白或斜线分隔的 OPEN、STRENGTHENED 状态且不含 CLOSED 状态的记录，只展示前四列
+- **Source Registry：** 查询先去首尾空白、转小写，再对解析单元格拼接文本匹配；按原有顺序展示前40条匹配记录，空查询匹配全部已解析行，超过40条时界面提示截断；Markdown 解析以首个竖线分隔行为表头、仅纳入后续同列数的非分隔行
+- 上述容量与解析规则属于表示层，而非科研纳入标准；未显示或未解析的记录本身不能证明信源缺失或证据缺口，应查阅原有 [Daily 索引](../reports/daily/)、[Watchlist](../watchlist/ACTIVE.md) 和 [Source Registry](../SOURCE_REGISTRY.md)
+
 ## Accessibility
 
 使用原生 HTML landmarks / table semantics、可见键盘 focus、系统 light/dark preference 与 `prefers-reduced-motion`；证据和 lifecycle 状态同时保留文本标签，不依赖颜色单独传达含义
