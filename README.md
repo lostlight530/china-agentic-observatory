@@ -141,7 +141,7 @@ Project examples:
 
 ## Publication and Citation / 出版与引用
 
-上方 DOI 标识本观察站的一个已归档 software publication，并提供稳定引用入口；
+上方 DOI 是本观察站软件版本家族的 concept DOI，不标识单个归档版本或当前 `main`；具体归档版本请引用 [Release Policy](RELEASE_POLICY.md) 中对应的 version DOI 与 tag/commit；
 
 **本仓库自己的 DOI 不是 C0–C6 外部信源，也不是关于中国政策、标准、企业、项目或产业状态的独立证据；**
 
