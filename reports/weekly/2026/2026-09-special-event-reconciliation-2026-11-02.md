@@ -94,3 +94,8 @@ MIIT sector-standard publication (09-01)
 - recommended retest: read full MIIT annex and CNNIC guide, then map exact technical clauses against implementer-version acceptance evidence
 
 **SPECIAL_DISPOSITION:** `DATED_INSTITUTIONAL_OBJECTS_RECOVERED / ONE_PROVISIONAL_SOURCE_EXCERPT / DAILY_GAPS_AND_WEEKS_PRESERVED`
+
+## 2026-12-31 source locator recheck / 后续来源校准
+
+- Original CNNIC hostname `www2.cnnic.cn` did not return page content through this retrieval interface; the publisher's equivalent [www.cnnic.cn source index](https://www.cnnic.cn/n4/2026/1008/c326-11701.html) supplied indexed text naming BKL-AISA/T09-2026 (2026/V1.0), three categories of enterprise-broker agents and nine certificate recipients; direct HTML retrieval of this source remained unavailable in this pass. Treat this as publisher-index evidence, not independently verified certificates or complete normative text. The event remains September 29, the report October 8
+- December 4 [CNNIC ATI adoption report](https://www.cnnic.cn/n4/2026/1204/c330-11764.html) was directly retrieved; identifies two registered and published Lingji community agents, distinct from the prior service-evaluation certificate cohort. This December continuation is linked in the [December aggregate](./2026-12-special-policy-standard-adoption-2026-12-31.md), not a second September event or Daily credit

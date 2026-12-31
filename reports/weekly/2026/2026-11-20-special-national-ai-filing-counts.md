@@ -30,3 +30,7 @@
 ## Disposition
 
 SOURCE_BOUNDED / NON_CANONICAL. Independent benchmark, deployment, runtime and conformance NOT_EXECUTED. November remains OPEN at the observation cutoff.
+
+## 2026-12-31 official source recheck / 原件复核
+
+本轮中央网信办原始公告直接返回正文，确认9–10月新增备案133、登记224，截至10月31日累计备案1245、登记955；原11月27中央直达超时的观察保留，今次不再依赖地方转载作为唯一可读来源；未逐项核查附件、服务注销或当前在线状态；同一公告不是第二独立统计来源

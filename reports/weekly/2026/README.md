@@ -1,5 +1,24 @@
 # 2026 Weekly Canonical Index / 2026 周报规范索引
 
+## Special research inventory — 2026-12-31 December AS_OF
+
+12月1–31日范围的回溯专题，本日实际重读来源、不是历史日报补写；Dec31 尚未自然日终。按主要研究月及唯一专题文件计数：9月10、10月10、11月10、12月10，共40；December 新增5篇独立、5篇聚合，历史23篇独立与7篇聚合仍保留，累计28篇独立、12篇聚合。专题文件数不是独立外部事件数；原 W53 与December依然OPEN
+
+| 类型 | 专题文件 | 对象归属 |
+|---|---|---|
+| 独立专题 | [GB/T 48073-2026实施日：框架标准与真实执行的分界](./2026-12-01-special-gbt48073-framework-effective.md) | 12月01日对象 |
+| 独立专题 | [智能体产品认证业务开放：评价对象不是模型成绩](./2026-12-07-special-ccrc-agent-product-certification.md) | 12月07日对象 |
+| 独立专题 | [MS-Agent：队列暂停状态如何跨输入与历史恢复](./2026-12-10-special-ms-agent-input-hold.md) | 12月10日对象 |
+| 独立专题 | [Qwen Code Managed Agent合入：工作区、恢复账本与交付件](./2026-12-18-special-qwen-managed-workspace-delivery.md) | 12月18日对象 |
+| 独立专题 | [Nexent北向调用：显式幂等键与持久运行收据](./2026-12-30-special-nexent-northbound-idempotent-run.md) | 12月30日对象 |
+| 聚合专题 | [政策到标准、认证与真实应用：四层治理时间线](./2026-12-special-policy-standard-adoption-2026-12-31.md) | 12月多对象研究 |
+| 聚合专题 | [开放模型、端侧执行与Harness候选发布：可用性并非同一个版本](./2026-12-special-model-and-harness-release-2026-12-31.md) | 12月多对象研究 |
+| 聚合专题 | [托管Agent的成功语义：空操作、遥测、恢复与交付](./2026-12-special-hosted-turn-outcomes-2026-12-31.md) | 12月多对象研究 |
+| 聚合专题 | [跨运行器的故障恢复：输入、任务、定时槽和重复准入](./2026-12-special-cross-runtime-recovery-2026-12-31.md) | 12月多对象研究 |
+| 聚合专题 | [权限、取消与资源清理：停止请求不等于外部副作用终止](./2026-12-special-authorization-and-cancellation-2026-12-31.md) | 12月多对象研究 |
+
+9–11月已有检查点与 canonical reports 保留；本次按需补充原始来源和现时重读证据，不改变历史执行日期或研究月归属
+
 ## 2026-12-31 AS_OF
 
 - [Integrated Daily](../../daily/2026/12/2026-12-31.md) — PARTIAL_DAY at original cutoff `2026-12-30T16:22:42Z` UTC

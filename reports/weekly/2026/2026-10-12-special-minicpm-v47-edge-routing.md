@@ -30,3 +30,7 @@ main文档可变，未锁定模型文件或复现速度；需要提交SHA、量�
 ## Disposition
 
 SOURCE_BOUNDED / NON_CANONICAL. Independent benchmark, deployment, runtime, and conformance NOT_EXECUTED. No new Native, independent original workstream, or historical hypothesis credit.
+
+## 2026-12-31 source location / 原链接复核
+
+原两个 OpenBMB/MiniCPM-V 链接本轮均由GitHub重定向至 [MiniCPM-o 文档](https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_v4dot7_zh.md) 与 [更新记录](https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/changelog_zh.md)；保留原先公开身份与观察日期，记录当前重定向关系；该关系不确定仓库名称迁移的精确时间，亦未固定十月权重文件或补作性能验证
