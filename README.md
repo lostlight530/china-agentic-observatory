@@ -11,6 +11,12 @@ A bilingual, source-grounded observatory for China's artificial-intelligence and
 
 本仓库是研究观察站，不是产品测试平台、能力认证机构、政策合规认证机构或全国部署状态数据库；
 
+## 2027 research directory handoff / 2027 科研目录接续
+
+- [Canonical report navigation / 规范报告索引](reports/README.md) · [January Daily / 1 月日报索引](reports/daily/2027/01/README.md) · [2027 Weekly / 周报索引](reports/weekly/2027/README.md) · [2027 Monthly / 月报索引](reports/monthly/2027/README.md)
+- [January independent audit directory / 1 月独立审计目录](historical-audits/2027-01/README.md); January 1–3 remain in [2026-W53](reports/weekly/2026/2026-W53.md)
+- Navigation only; no 2027 report, audit, execution, or settlement is asserted. The dated 2026 checkpoint below retains its original evidence boundary
+
 ## 2026-12-31 AS_OF
 
 - [Integrated Daily](reports/daily/2026/12/2026-12-31.md) · [Daily pack](reports/daily/2026/12/2026-12-31/README.md) — PARTIAL_DAY, observation cutoff `2026-12-30T16:22:42Z` UTC / Dec31 Asia/Shanghai
@@ -37,8 +43,8 @@ A bilingual, source-grounded observatory for China's artificial-intelligence and
 - [Daily reports / 日报](./reports/daily/)
 - [Weekly research / 周报](./reports/weekly/)
 - [Monthly research / 月报](./reports/monthly/)
-- [Special research / 特殊事件专题](./reports/weekly/2026/README.md) — 9–11月保留30份文件（23篇独立专题、7份聚合对账），每个主要研究月份10份；12月及后续专题以该索引为准
-- [Event ledger / 事件账本](./ledger/events/2026.jsonl) — 结构化事件与观察记录，与Special文件计数分开
+- [2026 Special research / 2026 特殊事件专题](./reports/weekly/2026/README.md) — 9–11月保留30份文件（23篇独立专题、7份聚合对账），每个主要研究月份10份；12月原始专题以该年度索引为准；2027专题按实际交付登记于新年度索引
+- [2026 event ledger / 2026 事件账本](./ledger/events/2026.jsonl) — 结构化事件与观察记录，与Special文件计数分开
 
 ## Web Presentation / 展示层
 
