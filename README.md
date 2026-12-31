@@ -89,7 +89,7 @@ A bilingual, source-grounded observatory for China's artificial-intelligence and
 - [Daily reports / 日报](./reports/daily/)
 - [Weekly research / 周报](./reports/weekly/)
 - [Monthly research / 月报](./reports/monthly/)
-- [Special research / 特殊事件专题](./reports/weekly/2026/README.md#special-research-inventory--2026-11-27-final-quantity-checkpoint) — 截至12月31日保留30份文件：23篇独立专题、7份聚合对账；按主要研究月份9月10份、10月10份、11月10份
+- [Special research / 特殊事件专题](./reports/weekly/2026/README.md) — 9–11月保留30份文件（23篇独立专题、7份聚合对账），每个主要研究月份10份；12月及后续专题以该索引为准
 - [Event ledger / 事件账本](./ledger/events/2026.jsonl) — 结构化事件与观察记录，与Special文件计数分开
 
 ## Web Presentation / 展示层
