@@ -3,6 +3,10 @@
 > A living baseline connecting global AI history with China's independent research, industrial, policy, and standards trajectory.  
 > 一份连接全球人工智能史与中国独立科研、产业、政策和标准路线的持续更新基线。
 
+**Scope clarification / 范围说明（2027-01-01）** — This is the August 2026 historical baseline; later observations belong to the [canonical reports](../reports/README.md) and [Source Registry](../SOURCE_REGISTRY.md). Dated factual corrections may be appended without extending the original historical window
+
+本文件保留截至2026年8月的历史基线，后续观察由规范报告与信源登记承载，不把后续记录回填为原历史观察
+
 ## 0｜Global roots and Chinese intellectual context / 全球根基与中国语境
 
 现代人工智能的直接技术根基来自形式逻辑、概率统计、控制论、信息论、神经网络和计算理论。1956 年“人工智能”作为学科名称形成后，中国相关研究长期以自动化、控制、模式识别、计算机科学、机器人、语音与图像处理等多条路径展开。

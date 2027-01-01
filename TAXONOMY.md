@@ -98,9 +98,9 @@ Official status is proposition-specific. An official policy source is not automa
 
 Use these states only when supported by the relevant object and source:
 
-`PLANNED`, `PROJECT_INITIATED`, `DRAFTING`, `CONSULTATION`, `REVIEW`, `APPROVED`, `PUBLISHED`, `IN_FORCE`, `SUPERSEDED`, `WITHDRAWN`, `UNCLEAR`
+`PLANNED`, `PUBLIC_NOTICE`, `PROJECT_INITIATED`, `DRAFTING`, `CONSULTATION`, `REVIEW`, `APPROVED`, `PUBLISHED`, `IN_FORCE`, `SUPERSEDED`, `WITHDRAWN`, `UNCLEAR`
 
-Not every object follows every state. Approval and publication may be distinct; publication and effectiveness may be distinct.
+`PUBLIC_NOTICE` establishes publication of a notice; `PROJECT_INITIATED` requires evidence of actual project initiation or registration. A notice alone does not establish initiation or approval. Not every object follows every state. Approval and publication may be distinct; publication and effectiveness may be distinct.
 
 ## Project/implementation maturity / 项目与实现成熟度
 
@@ -108,7 +108,7 @@ For software/model/platform/project objects:
 
 `ANNOUNCED`, `PREVIEW`, `OPEN_SOURCED`, `RELEASED`, `MAINTAINED`, `DEPLOYED`, `RESTRUCTURED`, `DEPRECATED`, `ARCHIVED`, `UNCLEAR`
 
-These states are object-scoped and can coexist across related layers. A standard can be `PUBLISHED` while an implementation remains `PREVIEW` or `UNCLEAR`.
+`DEPLOYED` requires named implementation and scope evidence, not an inference of national adoption. These states are object-scoped and can coexist across related layers. A standard can be `PUBLISHED` while an implementation remains `PREVIEW` or `UNCLEAR`.
 
 ## Date vocabulary / 日期词汇
 
