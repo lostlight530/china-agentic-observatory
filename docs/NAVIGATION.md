@@ -21,6 +21,8 @@
 - [Governance](../governance/README.md) — repository governance and review surfaces
 - [Historical independent audit index](../historical-audits/INDEX.md) — separate accepted audit and correction navigation
 
+- [Live evidence calendar and workstream reader](https://lostlight530.github.io/china-agentic-observatory/#timeline) — owning-week navigation, pinned date links and selectable C1–C8 reading; display only / 仅展示导航
+
 ## Presentation boundary / 展示边界
 
 - [Presentation-layer contract](README.md) — read-only projection, revision coherence, and accessibility constraints

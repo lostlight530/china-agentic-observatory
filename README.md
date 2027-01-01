@@ -57,6 +57,8 @@ A bilingual, source-grounded observatory for China's artificial-intelligence and
 
 本仓的[只读研究控制台](https://lostlight530.github.io/china-agentic-observatory/)由 GitHub Pages 发布 [`docs/`](./docs/)，基于已解析的 `main` 修订或明确标示的固定 fallback 投影最新 Daily、canonical Weekly/Monthly 状态、C1–C8 handoff、Watchlist、Source Registry 与 Twin Observatory 对照入口
 
+控制台首屏提供带观测截点及固定 SHA 原文入口的最新 Daily 和拥有周／月状态；所属 ISO 周按实际记录呈现日期状态，月内索引保留最近 14 个链接，C1–C8 分面可选择阅读；The source-backed calendar and workstream selector navigate existing evidence without implying a completed execution or changing research state
+
 展示层**不拥有研究状态**，也不创建第二套 evidence database；canonical source 缺失时显示 unavailable，不反推 lifecycle 或 maturity；详见 [`docs/README.md`](./docs/README.md)；
 
 **Daily discovery / 日报发现边界：** the projection reader searches at most four months starting with the current Asia/Shanghai month. A confirmed HTTP 404 or an empty index with a recognized monthly heading permits fallback. A nonempty index is evaluated by its canonical date links, not its heading; every extracted date must belong to that month. HTTP 403/429/5xx, transport/body failure, an empty index without a recognized heading, or a date link outside its owning month do not permit fallback. If all candidate indexes are absent or recognized-empty, discovery reports unavailable. See [projection-parser.test.cjs](tests/projection-parser.test.cjs) for the two-month fixture and error paths; it does not establish live GitHub availability

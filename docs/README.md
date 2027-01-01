@@ -44,6 +44,8 @@ current merged main + current observatory contract
 ## Display bounds / 展示容量
 
 - **Timeline：** 单一已发现月份索引内最多显示最近14个不同的本地 Daily 日期链接，按日期升序展示并定位到固定仓库 revision；不代表跨月历史或已完成执行次数
+- **Owning-week calendar / 所属周日历：** Seven ISO dates containing the latest discovered Daily, including a cross-year week. Links come only from that pinned monthly index or canonical Daily links in the pinned owning Weekly. Explicit date-specific PARTIAL_DAY / NOT_DUE / UNAVAILABLE / BLOCKED labels come from the latest Daily Status, the first explicit Weekly retained-date coverage field, or a matching dated facet-table Status; otherwise only linked/unlinked navigation is shown. Coverage text is retained verbatim; no completion rate or inferred date status. 所属周跨年仍以 ISO 周为准；无链接不等于缺失或成功，状态只投影源文档明确字段
+- **Workstream reader / 分面阅读：** Select a native labelled workstream button to read its latest pinned pack excerpt and original source link; unavailable pack readings stay unavailable. All other evidence and source boundaries remain unchanged. 分面选择不改变任何科研责任、结算状态、历史或证据
 - **Watchlist：** 按解析行原有次序，最多显示12条 `Status` 字段含空白或斜线分隔的 OPEN、STRENGTHENED 状态且不含 CLOSED 状态的记录，只展示前四列
 - **Source Registry：** 查询先去首尾空白、转小写，再对解析单元格拼接文本匹配；按原有顺序展示前40条匹配记录，空查询匹配全部已解析行，超过40条时界面提示截断；Markdown 解析以首个竖线分隔行为表头、仅纳入后续同列数的非分隔行
 - 完整 Registry 直接链接固定到当前投影 revision；解析范围不包含独立日期说明和不同列数的表格，未取得固定 revision 时明确标为实时未核验链接
