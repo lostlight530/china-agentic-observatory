@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark light">
   <meta name="description" content="Read-only presentation layer for the China Agentic Observatory, projected from canonical repository surfaces.">
   <title>China Agentic Observatory — Research Console</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="./styles.css?layout=evidence-calendar">
+  <script type="module" src="./app.js?layout=evidence-calendar"></script>
 </head>
 <body class="china" data-observatory="china" data-repo="china-agentic-observatory" data-twin-repo="agentic-frontier-observatory" data-twin-homepage="https://lostlight530.github.io/agentic-frontier-observatory/">
   <a class="skip-link" href="#main">Skip to research state</a>
@@ -26,8 +26,8 @@
     <section id="top" class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">Repository-grounded · read-only projection</p>
-        <h1 id="hero-title">Track policy, standards, research, infrastructure, industry, and lifecycle state without collapsing exact objects into narrative.</h1>
-        <p class="hero-deck">中国人工智能与智能体生态的 policy、standards、data、evaluation、infrastructure、industry 与 lifecycle governance — 从本仓当前 canonical research surfaces 投影。</p>
+        <h1 id="hero-title">China AI and agentic systems — observation with precise evidence.</h1>
+        <p class="hero-deck">中国人工智能与智能体生态的 policy、standards、data、evaluation、infrastructure、industry 与 lifecycle governance — 从本仓当前 canonical research surfaces 投影，保留 exact object 与证据边界</p>
       </div>
       <aside class="projection-note" aria-label="Projection boundary">
         <span class="signal" aria-hidden="true"></span>
@@ -44,11 +44,18 @@
     </section>
     <section id="timeline" class="section" aria-labelledby="timeline-title">
       <div class="section-heading"><p class="section-index">02 / Time</p><h2 id="timeline-title">Repository observation timeline</h2><p>Observation date is not event date, publication date, effective date, or transition date.</p></div>
-      <div class="panel"><ol id="timeline-list" class="timeline-list" aria-label="Recent daily observations"></ol></div>
+      <div class="panel">
+        <div class="calendar-heading"><h3>Owning ISO week / 所属周</h3><p class="panel-kicker">Recorded statuses · pinned links</p></div>
+        <ol id="week-calendar" class="week-calendar" aria-label="Seven dates of the owning ISO week"></ol>
+        <p id="week-coverage" class="calendar-note" aria-live="polite">Reading the owning Weekly checkpoint…</p>
+        <p class="calendar-note">A linked date is a navigation record, not a completed execution. Unlinked dates do not establish absence or completion; labels come only from explicit source records at their cutoffs.</p>
+        <div class="calendar-heading month-calendar-heading"><h3>Recent monthly index / 月内索引</h3><p class="panel-kicker">Latest 14 distinct links from one index</p></div>
+        <ol id="timeline-list" class="timeline-list" aria-label="Recent daily observations"></ol>
+      </div>
       <div class="panel hypotheses-panel"><div class="panel-heading"><p class="panel-kicker">Current weekly hypotheses</p><a id="weekly-link" class="source-link" href="#">Open Weekly ↗</a></div><div id="hypothesis-list" class="hypothesis-list"></div></div>
     </section>
     <section id="workstreams" class="section" aria-labelledby="workstreams-title">
-      <div class="section-heading"><p class="section-index">03 / Responsibility map</p><h2 id="workstreams-title">C1–C8 workstreams</h2><p>每张卡片来自最新 Daily pack 的 bounded handoff，不是排名、评分或成熟度推断。</p></div>
+      <div class="section-heading"><p class="section-index">03 / Responsibility map</p><h2 id="workstreams-title">C1–C8 workstreams</h2><p>选择左侧 C1–C8 分面，右侧读取最新 Daily pack 的 bounded handoff 与固定修订原文，不作排名、评分或成熟度推断</p></div>
       <div id="workstream-grid" class="workstream-grid"></div>
     </section>
     <section id="watchlist" class="section" aria-labelledby="watchlist-title">
