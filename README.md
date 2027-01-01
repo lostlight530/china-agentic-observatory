@@ -15,7 +15,7 @@ A bilingual, source-grounded observatory for China's artificial-intelligence and
 
 - [Integrated Daily](reports/daily/2027/01/2027-01-01.md) · [Daily pack](reports/daily/2027/01/2027-01-01/README.md) — PARTIAL_DAY, observation cutoff `2026-12-31T16:23:19Z UTC / 2027-01-01 00:23:19 Asia/Shanghai`
 - [W53](reports/weekly/2026/2026-W53.md) OPEN 5/7 retained date identities after the accepted Daily; Jan02–03 NOT_DUE at this cutoff; H50 remain OPEN
-- [January monthly navigation](reports/monthly/2027/README.md) is not a monthly report or settlement; historical December and W52 original states preserved
+- [January monthly navigation](reports/monthly/2027/README.md) is not a monthly report or settlement; December original checkpoints and W52 original state preserved; [December calendar/delivery settlement](reports/monthly/2026/2026-12.md) is CLOSED_WITH_GAPS
 - [January independent A1](historical-audits/2027-01/2027-01-01-a1-source-content-review.md) and [A2](historical-audits/2027-01/2027-01-01-a2-month-content-review.md) are accepted documentary reviews; A1 prior-day January primary scope is empty, A2 admits one PARTIAL_DAY unit
 
 ## 2027 research directory handoff / 2027 科研目录接续
@@ -51,7 +51,7 @@ A bilingual, source-grounded observatory for China's artificial-intelligence and
 - [Weekly research / 周报](./reports/weekly/)
 - [Monthly research / 月报](./reports/monthly/)
 - [2026 Special research / 2026 特殊事件专题](./reports/weekly/2026/README.md) — 9–11月保留30份文件（23篇独立专题、7份聚合对账），每个主要研究月份10份；12月原始专题以该年度索引为准；2027专题按实际交付登记于新年度索引
-- [2026 event ledger / 2026 事件账本](./ledger/events/2026.jsonl) — 结构化事件与观察记录，与Special文件计数分开
+- [2026 event ledger / 2026 事件账本](./ledger/events/2026.jsonl) — 结构化事件与观察记录，与Special文件计数分开; selective admission under [methodology](METHODOLOGY.md#selective-event-ledger--选择性事件账本)
 
 ## Web Presentation / 展示层
 
@@ -101,11 +101,11 @@ benchmark claim != benchmark reproduced
 
 Standards/policy examples:
 
-`PLANNED · PUBLIC_NOTICE · DRAFTING · CONSULTATION · REVIEW · APPROVED · PUBLISHED · IN_FORCE · SUPERSEDED · WITHDRAWN`
+`PLANNED · PUBLIC_NOTICE · PROJECT_INITIATED · DRAFTING · CONSULTATION · REVIEW · APPROVED · PUBLISHED · IN_FORCE · SUPERSEDED · WITHDRAWN · UNCLEAR`
 
 Project examples:
 
-`ANNOUNCED · PREVIEW · OPEN_SOURCED · RELEASED · MAINTAINED · RESTRUCTURED · DEPRECATED · ARCHIVED · UNCLEAR`
+`ANNOUNCED · PREVIEW · OPEN_SOURCED · RELEASED · MAINTAINED · DEPLOYED · RESTRUCTURED · DEPRECATED · ARCHIVED · UNCLEAR`
 
 一个 2026 年的 current-state recheck 只能证明检查当时可观察到的状态；除非存在直接时间证据，否则不能反推出精确 transition timestamp；
 
