@@ -1,5 +1,10 @@
 # Reports / 研究报告
 
+## Directory entry points
+
+- [Daily](daily/README.md) · [Weekly](weekly/README.md) · [Monthly](monthly/README.md)
+- Calendar directory owners provide navigation; strict date-pack contents remain original evidence, not README generation targets. Direct date-pack index files and facet files are kept in their existing historical paths
+
 The report tree is the observatory's time-ordered research memory.
 
 ```text
